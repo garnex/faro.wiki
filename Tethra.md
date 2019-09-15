@@ -16,7 +16,7 @@
 
 **Festivals**: The Night of Passions
 
-## History:
+## History
 Tethra was the first mortal to truly understand magic, it’s origins and how to manipulate it.  As a magician he determined the formulations of many common spells, split the spells into schools and started the first legitimate academy for magic.
 
 His prowess for magic was so great that he didn’t understand the dire consequences of others learning his magic until it was too late.  Tethra nearly died in an accident caused by his student but was saved by Og and turned into a god.
