@@ -9,12 +9,12 @@ People in the town don’t look terribly happy (Insight DC 12) but are happy to 
 Around 1000 people in this town, most human, a handful of halflings and elves and then a smattering of the other races
 
 ## NPCs
-Linnus Wholcotte - mayor
+**Linnus Wholcotte** - mayor
 
-Ghini Eagleye - captain of the militia
+**Ghini Eagleye** - captain of the militia
 
-Kieron - priest of Polyphemus (crafting, N)
+**Kieron** - priest of Polyphemus (crafting, N)
 
-Cloten - mill operator
+**Cloten** - mill operator
 
 Town militia - 15
