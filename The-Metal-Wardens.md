@@ -1,0 +1,1 @@
+A rival guild meant to manage the tin trade.  They are directly controlled by two of the noble families and are beholden to one of the pilgrims of Og, Loki.  They spread their control over tin by spreading their religion of Loki.
