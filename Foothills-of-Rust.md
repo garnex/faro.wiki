@@ -1,0 +1,1 @@
+The rolling foothills are covered in crabapple, maple and purple-leaf plum trees.  Thick underbrush covers the forest floor.  A wide variety of forest animals inhabit the lands as well as goblins and worgs.  Rumors of centaurs inhabiting a small hidden community run wild, but its exact location remains illusive.
