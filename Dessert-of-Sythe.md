@@ -1,0 +1,1 @@
+Dessert of Sythe dessert in Eastenburrow Rose Grasslands The Rose Grasslands are lightly rolling hills with the occasional cluster of trees, mainly in ravines. The tall grasses are spotted with clusters of red and pink flowers.
