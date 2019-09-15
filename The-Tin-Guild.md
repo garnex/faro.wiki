@@ -1,0 +1,1 @@
+A group of entrepreneurs and dedicated mercenaries who control the supply of tin.  They dictate price and who the profits go to (namely noble families).  They are immensely rich and have gained so much power, rival guilds have started to form.  They employ a large number of mercenaries who help maintain their power.
