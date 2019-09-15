@@ -53,12 +53,12 @@
 ## The New gods
 **Lesser Deities**
 * [[Bestla]]
-* [[Gormv
+* [[Gorm]]
 * [[Gymir]]
 * [[Hymir]]
 * [[Loki]]
 * [[Rindr]]
-* [[Suttungrv
+* [[Suttungr]]
 * [[Kroni]]
 * [[Iovan]]
 * [[Kua Fu]]
