@@ -8,15 +8,15 @@ Faro is a turbulent land stretching across two continents and encompassing thous
 
 [[The Uncharted Islands]]
 ## Organizations
-[[Foxlorn Mystics]]
-[[The Black Thumbs]]
-[[Bronze Brothers]]
-[[Radiant Order of Argus Panoptes]]
-[[Knightly order of Goliath]]
-[[The Heralds of Elatha]]
-[[The Guardians of Tethra]]
-[[The Tin Guild]]
-[[The Metal Wardens]]
+* [[Foxlorn Mystics]]
+* [[The Black Thumbs]]
+* [[Bronze Brothers]]
+* [[Radiant Order of Argus Panoptes]]
+* [[Knightly order of Goliath]]
+* [[The Heralds of Elatha]]
+* [[The Guardians of Tethra]]
+* [[The Tin Guild]]
+* [[The Metal Wardens]]
 
 
 
