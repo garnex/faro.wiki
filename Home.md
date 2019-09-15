@@ -19,9 +19,4 @@ Faro is a turbulent land stretching across two continents and encompassing thous
 * [[The Metal Wardens]]
 
 
-
-
-
-
-
-## History
+## [[History of Faro]]
