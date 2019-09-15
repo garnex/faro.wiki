@@ -3,9 +3,16 @@ Mitraland is a large continent containing the regions of Easternburrow, Mercia, 
 
 ## Regions
 [[Easternburrow]]
+
 [[Mercia]]
+
 [[Brunswick]]
+
 [[Kragmok]]
+
 [[Velmi]]
+
 [[Felmaria]]
+
 [[Tumaris]]
+
