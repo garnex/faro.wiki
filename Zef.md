@@ -1,4 +1,3 @@
-# Zef
 City on the edge of the Sythe Dessert in Eastenburrow
 
 ## Description
