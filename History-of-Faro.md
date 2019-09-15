@@ -47,30 +47,42 @@ The few remaining dragons fled to remote and often desolate areas of the world, 
 Humans who have dared to attempt to track these lairs down have meet a lot folly end.
 Dragons, long familiar with the art of magic, learned to change themselves to look like humanoids and started wandering the world, learning of the Godkin and Earthkin cultures, strengths and weaknesses.
 They watched as the Earthkin and Godkin forgot their feud with dragons and started their feuds with each other.  The dragons amassed wealth and power in the human society and over the centuries, slowly changed their views of dragonkind.
+
 Their plan has worked so well that there are now numerous religions that praise and revere dragons.
 Alas, an aging ancient dragon slipped up and revealed herself in Caladen.  The people reacted with shock and horror, putting into question the true identity of all of the nobles.
+
 The news spread fast and suspicions have run amuck.  While most Earthkin and Godkin have no way of detecting a dragon in hiding, the High Mages do, though at a potentially great cost.
+
 Nobility, the rich and powerful have lost much of the trust placed in their hands.  Everyone is suspicious.
 
 
 ## Conflict with the High Mages
 500 years ago a talented wizard named Hilde accidentally found a method of casting spells with extremely more powerful effects.  Increasing the power of a spell, sometime doubling the effect, was not an uncommon practice amongst wizards, but Hilde was able to cast spells that would sometimes produce effects 10x more powerful than the original.  Unfortunately, the effects of these spells could be erratic, unpredictable and often dangerous.
 Casting aside the danger, a group of talented wizards began experimenting with these new techniques and found that it unlocked strange and sometimes terrifying effects.  Naming themselves the High Mages (and all other mages Low Mages), they set on a quest to control and master this new type of magic.
+
 Over the next fifty years, High Mages were one by one cast out of their societies after numerous experiments went horribly awry, some accidentally killing dozens of people.
+
 In a single incident referred to as the “ground sink of Parteth”, over 500 people suddenly sank waist deep into the ground.  Most of the people died slow and horrible deaths as people desperately tried to keep them alive and eventual remove them by cutting off their legs.  Only 12 survived.
+
 Outrage and shock sent the Godkin into a fit of anger.  The Godkin cities attempted to execute or expel the High Mages but the power the High Mages held was great.
+
 Many High Mages fled but a few stayed to try and assert their right as the true masters of the Godkin.  Three cities fell to the High Mages ?, ?, and ?.  The outcast High Mages flocked to these towns, strengthening their grip over the inhabitants.
+
 Strict social hierarchies emerged in these cities meant to cultivate new wizards.
 Today, these cities remain under the influence of the High Mages.  The tension remains high with the outside world but the distance and potential for real destruction has prevented any real conflict.
 
 ## Conflict between the Earthkin and Godkin Races
 While originally the humanoids were able to live at peace with each other, when the war with the dragons ended, this ended the kinship between races.  Elves, dwarves, humans, gnomes and halflings bonded together calling themselves the Godkin, seeing each other as equals and more refined, cultured and civilized than the other humanoid races.
+
 Tensions flared as disdain turned to hatred.  The Godkin, seeing the Earthkin turn to horrific practices such as cannibalism, torture and extremely violent behavior could no longer tolerate the barbaric nature of the Earthkin.
 Seeing no punishments handed down from the Earthkin’s gods, they saw no choice but to expel them from society.
 War raged for many years until the Earthkin left the populated Godkin cities and built new cities far away from the Godkin.
+
 As the centuries passed, remembrance of the feud passed and some Earthkin were allowed back into Godkin society, but always as low class citizens.  The Dragonborn and Tieflings amongst the few, with Kenku rarely as well.
 The Earthkin that remained away from civilized world turned to more and more barbaric practices, their gods turning more and more evil and spiteful as their followers became more corrupted.
+
 Today, the barbaric Earthkin plague the civilized cities of the Godkin, raid their caravans, enslave their people and commit all manner of atrocities upon them.
+
 Yet some Earthkin have found a different path.  Some Orcs and Hobgoblins have erected cities in hopes of civilizing their people and reopening a path to peace with the Godkin.  Though the hate still flows deep, their acts have tempered the hate between the Earthkin and Godkin.
 
 ## Conflict between Noble Families
