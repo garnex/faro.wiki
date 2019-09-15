@@ -20,3 +20,4 @@ Faro is a turbulent land stretching across two continents and encompassing thous
 
 
 ## [[History of Faro]]
+## [[Gods of Faro]]
