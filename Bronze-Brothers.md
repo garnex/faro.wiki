@@ -1,0 +1,1 @@
+Mercenary group based out of Caladan.  They will hire just about anyone and are known for taking on unscrupulous work.  In fact, they don’t really care what type of work they take on just so long as they are paid.
