@@ -15,17 +15,17 @@
 * [[Keld]]
 
 #Places
-[[Red Forest of Mercia]]
-[[Monastery of Shren Allanar]]
-[[Shren Forest (Fey Forest)]]
-[[Foothills of Rust]]
-[[Mountains of Rust]]
-Sea of Clouds - Sea in Mercia
-Mercia Flatlands -  plains in Mercia
-Deepeye Forest - forest in Mercia
-Lang Steppes - steppes in Mercia
-[[Mighty Sow River]]
-[[Red Swine River]]
+* [[Red Forest of Mercia]]
+* [[Monastery of Shren Allanar]]
+* [[Shren Forest (Fey Forest)]]
+* [[Foothills of Rust]]
+* [[Mountains of Rust]]
+* Sea of Clouds - Sea in Mercia
+* Mercia Flatlands -  plains in Mercia
+* Deepeye Forest - forest in Mercia
+* Lang Steppes - steppes in Mercia
+* [[Mighty Sow River]]
+* [[Red Swine River]]
 
 
 
