@@ -9,6 +9,7 @@
 * [[Brightridge]]
 * [[Rendrick]]
 * [[Aulbesmil]]
+* [[Embertide]]
 
 
 # Places
