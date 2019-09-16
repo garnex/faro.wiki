@@ -9,4 +9,5 @@
 * [[Milkas Bay]]
 
 # Places
-[[Bluetop Mountains]]
+* [[Bluetop Mountains]]
+* [[Ilmayo]]
