@@ -1,0 +1,1 @@
+A port town on the southern coast of Glenbell.
