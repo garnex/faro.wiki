@@ -1,6 +1,7 @@
 # Areas
 
 [[Hiensland]] - a small wealthy kingdom in Glenbell
+[[Majas]]
 
 # Cities
 * [[Moskel]]
