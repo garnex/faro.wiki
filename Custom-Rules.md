@@ -38,8 +38,40 @@ Casting higher level spells may catch the eye of magical inquisitors such as The
 Regardless of what a spell says, if a spell causes physical damage, it can cause damage to your surroundings.
 If you cause physical damage, roll a d20, if it is lower than the amount of damage caused, the physical damage caused an extra effect.  Some examples, fire damage could start your clothing on fire, cold damage could shatter glass vials, acid damage could eat holes in metal armor, etc.
 
+## Magic Items
+Few magic items exist in the world, they are unlikely to be purchasable in shops (this does not include alchemy and herbalist creations).  Magic items gain power the longer they exist and the more they are used.  Great heroic feats can improve the items quickly, otherwise they slowly attune to the user and improve over time.  The more an item is used, the more likely it is to improve.
+
+### Identifying a Magic Item
+The identification of a magic item gives you three pieces of information; the current attributes of the item, the history of the item and potential future of the item.  There are three ways to determine some of these properties, through the use of the spell Identify, by closely inspecting the item and by researching the item.
+
+**Identification via the Identify Spell**
+
+Casting the identify spell will immediately tell you the current attributes.
+
+**Identification through Inspection**
+
+Closely inspecting an item can also reveal its current attributes.  To identify a magic item through inspection, it must be first determined if the item is arcane or divine in nature, which can be determined through the detect magic spell.  If the item is arcane in nature, then an Arcane check is used to identify the item; similarly, if the item is divine in nature, then a Religion check is used to identify the item.  The target roll for each item is below.  Identification this way takes 4 hours per item (or group of items for potions).
+
+| Type          | Target Roll to Identify |
+| :---          |    :----:   |
+| Potion        | 10       |
+| Ring          | 13       |
+| Rod           | 15       |
+| Staff         | 14       |
+| Wand          | 10       |
+| Weapon        | 16       |
+| Armor         | 17       |
+| Miscellaneous | 15       |
+| Relic         | 13       |
+| Artifact      | Varies   |
 
 
+
+**Researching an Item**
+
+Researching an item can reveal the history behind it and it’s potential future abilities.  To research the history of an object, one must use the Investigate skill (the difficulty is different for each item) and have access to historical records, which can often be found at places like libraries.  
+
+The length of time required to determine an item's history depends on the success of the skill check as well as the power of an item; more powerful items take longer to research as they have existed longer.
 
 
 
