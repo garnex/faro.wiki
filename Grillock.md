@@ -23,4 +23,5 @@ Small vegetable gardens slowly encroach on the woods where logging has felled th
 
 ## Culture
 The people of Grillock are friendly
+
 They are expert wood workers and make excellent maple syrup
