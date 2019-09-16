@@ -20,3 +20,7 @@ Six stone pillars hold up a roof made of red wood.  Braziers sit unlit next to e
 ### Logging Camp
 About a quarter mile outside of town two small wooden huts sit next to several large piles of logs.  200ft beyond the huts sits the dense red maple forest.  The area is speckled with stumps and charred holes where stumps have recently been removed.
 Small vegetable gardens slowly encroach on the woods where logging has felled the woods.
+
+## Culture
+The people of Grillock are friendly
+They are expert wood workers and make excellent maple syrup
