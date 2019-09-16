@@ -65,8 +65,6 @@ Closely inspecting an item can also reveal its current attributes.  To identify 
 | Relic         | 13       |
 | Artifact      | Varies   |
 
-
-
 **Researching an Item**
 
 Researching an item can reveal the history behind it and it’s potential future abilities.  To research the history of an object, one must use the Investigate skill (the difficulty is different for each item) and have access to historical records, which can often be found at places like libraries.  
@@ -74,8 +72,18 @@ Researching an item can reveal the history behind it and it’s potential future
 The length of time required to determine an item's history depends on the success of the skill check as well as the power of an item; more powerful items take longer to research as they have existed longer.
 
 
+## Item Quality
+### Weapon Quality
+Weapons come in three levels of quality.
+* Low quality weapons cost ¼ the listed price but break and become unusable on roll of 1.
+* Normal quality weapons cost the listed price and bend or become damaged on a roll of 1.  They are ineffectual and do -2 damage until repaired.
+* High quality weapons cost twice the listed price and are unaffected on a roll of 1.
 
-
+## Armor Quality
+Armor come in three levels of quality.
+* Low quality armor cost ¼ the listed price but is destroyed if you fall below 0 HP as a result of physical damage.
+* Normal quality armor cost the listed price and becomes damaged if you fall below 0 HP.  It becomes ineffectual and provides -2 AC (minimum of 0) until repaired.
+* High quality armor cost twice the listed price and is unaffected if you fall below 0 HP.
 
 
 
