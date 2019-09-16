@@ -13,7 +13,7 @@ The guards are not interested in helping them.
 The second guard searches their belongings
 * Are you a member of the military?
 * Are you a registered mercenary?
-* That vehicle is not allowed inside the walls
+* Vehicles are not allowed inside the walls
 
 ## Places
 ### Mercenary Guild
