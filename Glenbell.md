@@ -5,6 +5,8 @@
 # Cities
 * [[Moskel]]
 * [[Istacul]]
+* [[Ford Bay]]
+* [[Milkas Bay]]
 
 # Places
 [[Bluetop Mountains]]
