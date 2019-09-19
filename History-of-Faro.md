@@ -88,22 +88,22 @@ Humanoids seeing dragons as terrifying adversaries marched large armies into the
 The few remaining dragons fled to remote and often desolate areas of the world, digging caves deep into the ground, lacing them with horrendous traps and hoarding their massive treasure within.
 
 Humans who have dared to attempt to track these lairs down have meet a lot folly end.
-Dragons, long familiar with the art of magic, learned to change themselves to look like humanoids and started wandering the world, learning of the Godkin and Earthkin cultures, strengths and weaknesses.
-They watched as the Earthkin and Godkin forgot their feud with dragons and started their feuds with each other.  The dragons amassed wealth and power in the human society and over the centuries, slowly changed their views of dragonkind.
+Dragons, long familiar with the art of magic, learned to change themselves to look like humanoids and started wandering the world, learning of the Godkin and Earthkin cultures, strengths and weaknesses.  
+They watched as the Earthkin and Godkin forgot their feud with dragons and started their feuds with each other.  The dragons amassed wealth and power in the human society and over the centuries, slowly changed their views of dragonkind.  
 Their plan has worked so well that there are now numerous religions that praise and revere dragons.
-Alas, an ancient iron dragon named Yithmartha slipped up and revealed herself in Caladen.  The people reacted with shock and horror, putting into question the true identity of all of the nobles.
-The news spread fast and suspicions have run amuck.  While most Earthkin and Godkin have no way of detecting a dragon in hiding, the High Mages do, though at a potentially great cost.
+Alas, an ancient iron dragon named Yithmartha slipped up and revealed herself in Caladen.  The people reacted with shock and horror, putting into question the true identity of all of the nobles.  
+The news spread fast and suspicions have run amuck.  While most Earthkin and Godkin have no way of detecting a dragon in hiding, the High Mages do, though at a potentially great cost.  
 Nobility, the rich and powerful have lost much of the trust placed in their hands.  Everyone is suspicious.
 
 
 ## Conflict with the High Mages
 500 years ago a talented wizard named Hilde accidentally found a method of casting spells with extremely more powerful effects.  Increasing the power of a spell, sometime doubling the effect, was not an uncommon practice amongst wizards, but Hilde was able to cast spells that would sometimes produce effects 10x more powerful than the original.  Unfortunately, the effects of these spells could be erratic, unpredictable and often dangerous.
-Casting aside the danger, a group of talented wizards began experimenting with these new techniques and found that it unlocked strange and sometimes terrifying effects.  Naming themselves the High Mages (and all other mages Low Mages), they set on a quest to control and master this new type of magic.
-Over the next fifty years, High Mages were one by one cast out of their societies after numerous experiments went horribly awry, some accidentally killing dozens of people.
-In a single incident referred to as the “ground sink of Parteth”, over 500 people suddenly sank waist deep into the ground.  Most of the people died slow and horrible deaths as people desperately tried to keep them alive and eventual remove them by cutting off their legs.  Only 12 survived.
-Outrage and shock sent the Godkin into a fit of anger.  The Godkin cities attempted to execute or expel the High Mages but the power the High Mages held was great.
-Many High Mages fled but a few stayed to try and assert their right as the true masters of the Godkin.  Three cities fell to the High Mages ?, ?, and ?.  The outcast High Mages flocked to these towns, strengthening their grip over the inhabitants.
-Strict social hierarchies emerged in these cities meant to cultivate new wizards.
+Casting aside the danger, a group of talented wizards began experimenting with these new techniques and found that it unlocked strange and sometimes terrifying effects.  Naming themselves the High Mages (and all other mages Low Mages), they set on a quest to control and master this new type of magic.  
+Over the next fifty years, High Mages were one by one cast out of their societies after numerous experiments went horribly awry, some accidentally killing dozens of people.  
+In a single incident referred to as the “ground sink of Parteth”, over 500 people suddenly sank waist deep into the ground.  Most of the people died slow and horrible deaths as people desperately tried to keep them alive and eventual remove them by cutting off their legs.  Only 12 survived.  
+Outrage and shock sent the Godkin into a fit of anger.  The Godkin cities attempted to execute or expel the High Mages but the power the High Mages held was great.  
+Many High Mages fled but a few stayed to try and assert their right as the true masters of the Godkin.  Three cities fell to the High Mages [Mytornak] , ?, and ?.  The outcast High Mages flocked to these towns, strengthening their grip over the inhabitants.  
+Strict social hierarchies emerged in these cities meant to cultivate new wizards.  
 Today, these cities remain under the influence of the High Mages.  The tension remains high with the outside world but the distance and potential for real destruction has prevented any real conflict.
 
 ## Conflict between the Earthkin and Godkin Races
@@ -121,7 +121,7 @@ Today, the barbaric Earthkin plague the civilized cities of the Godkin, raid the
 Yet some Earthkin have found a different path.  Some Orcs and Hobgoblins have erected cities in hopes of civilizing their people and reopening a path to peace with the Godkin.  Though the hate still flows deep, their acts have tempered the hate between the Earthkin and Godkin.
 
 ## Conflict between Noble Families
-For thousands of years, the towns and villages have fought over precious resources and over greviounsouses.  The most valued of resources, tin, is rare and necessary to create bronze, the basis behind weapons and tools alike.  Those who control the tin may command society as a whole.
+For thousands of years, the towns and villages have fought over precious resources and over greviounsouses.  The most valued of resources, tin, is rare and necessary to create bronze, the basis behind weapons and tools alike.  Those who control the tin may command society as a whole.  
 Nobel families have fought hundreds of skirmishes in attempt to control his precious resource.  These conflicts caused massive problems for the peasants who finally took up arms and forced the noble families to resolve their attempts to control the tin.  A deal between noble families was finally struck and a new guild was formed, The Tin Guild, whose sole purpose is to mine and distribute tin while providing the nobel families with a fair share of the revenue.
 
 The Tin Guild now controls the full supply of tin and thereby keep the noble families in check.  The Tin Guild has gained so much power, the noble families now try and infiltrate it to influence the distribution of money while other noble families are plotting against the immense power the Tin Guild now holds.  Chaos is brewing.
