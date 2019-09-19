@@ -1,38 +1,36 @@
 
 # Timeline
-**BGE** - Before Godkin, Earthkin
- 
-**AK** - Age of the Kin
-
-**SAGK** - Second Age of the Godkin
+**BGE** - Before Godkin, Earthkin  
+**AK** - Age of the Kin  
+**SAGK** - Second Age of the Godkin  
 
 **100,000 BGE** - First recorded history of Giants.  Oral history describes tribal behavior.  
 **20,000 BGE** - Massive cities filled with hundreds of thousands Giants spring up all over the world.  Giants master arcane magic  
 **15,000 BGE** - Giants begin the great awakening.  Og ascends to godhood.  
 **14,500 BGE** - Og helps the first First children ascend to godhood  
 **14,000 BGE** - Giants begin to master divine magic  
-11,000 BGE - The First children help six new giant gods ascend, the gods of destruction  
-10,750 BGE - The gods of destruction begin forming dragons from fire and stone.  Betrayed, Og leaves.  
-10,000 BGE - The war with the dragons begins.  The giants start construction of 100 Titan Fortresses, meant as the ultimate protection from dragons.   
-2,000 BGE - The dragons have wiped out 90% of the giants.  Three of the Titan Fortresses are finally completed, the remainder have been destroyed or abandoned.  Many thousands of giants seal themselves into the Fortresses.  
-1,000 BGE - Og returns and helps 16 new gods ascend, the gods of balance.  
-900 BGE - Og creates “The Titans Pilgrimage” to allow any giant to ascend.  This is the last time anyone hears from Og.  
-0 AK - The gods of balance form the Earthkin and Godkin and help them build cities to combat the dragon threat.  The war between Earthkin, Godkin and the dragons begin.  
-2423 AK - The Earthkin and Godkin destroy the last major horde of dragons.  The remaining dragons flee to remote areas.  
-2775 AK - The first clans of the giants leave the Titan Fortress of Folkenspire after thousands of years of squabbling and in fighting degenerated their society.  
-2982 AK - Struggles between the Earthkin and Godkin begin.  Conflict over right to rule and citizenship mare relations.  
-3128 AK, 0 SAGK - The Earthkin begin leaving the cities en mass.  War breaks out between the Earthkin and Godkin.  
-1024 SAGK - The wars between the Earthkin and Godkin finally fizzles out as Godkin establish walled city states and alliances to fend off the Earthkin.  The Earthkin head off into the wilderness to establish new clans and cities.  Their attempts at city building is mostly unsuccessful and many return to savage ways.  
-1154 SAGK - A group of Godkin discover the Titan Fortress of Argus Apex.  Their fear takes of the best of them and they retreat.  
-1160 SAGK - A massive army of Godkin raid Argus Apex, killing most of the giants inside who were completely unaware of Godkins existence.  
-3905 SAGK - Arcane Godkin mages discover dangerous new magic.  They are called high mages.  
-3912 SAGK - Godkin cities begin expelling high mages  
-3930 SAGK - The high mages establish the three high mage cities, sealing themselves off from the rest of Godkin society.  
-3956 SAGK - The first fiend portal opens.  Fiends pour through, killing countless Earthkin and Godkin, destroying hundreds of cities.  
-4011 SAGK - The Guardians of Tethra are established to prevent future uses of high magics.  Inquisitors are sent out to hunt down transgressors.  
-4050 SAGK - The fiend hunters organize, establishing the Black Order (which later becomes the Black Thumbs) and establishing fiend hunter schools in several cities.  
-4120 SAGK - The fiend portal is finally closed  
-4228 SAGK - Members of the Black Order, now in positions of leadership cause great disorder which sparks war.  
+**11,000 BGE** - The First children help six new giant gods ascend, the gods of destruction  
+**10,750 BGE** - The gods of destruction begin forming dragons from fire and stone.  Betrayed, Og leaves.  
+**10,000 BGE** - The war with the dragons begins.  The giants start construction of 100 Titan Fortresses, meant as the ultimate protection from dragons.   
+**2,000 BGE** - The dragons have wiped out 90% of the giants.  Three of the Titan Fortresses are finally completed, the remainder have been destroyed or abandoned.  Many thousands of giants seal themselves into the Fortresses.  
+**1,000 BGE** - Og returns and helps 16 new gods ascend, the gods of balance.  
+**900 BGE** - Og creates “The Titans Pilgrimage” to allow any giant to ascend.  This is the last time anyone hears from Og.  
+**0 AK** - The gods of balance form the Earthkin and Godkin and help them build cities to combat the dragon threat.  The war between Earthkin, Godkin and the dragons begin.  
+**2423 AK** - The Earthkin and Godkin destroy the last major horde of dragons.  The remaining dragons flee to remote areas.  
+**2775 AK** - The first clans of the giants leave the Titan Fortress of Folkenspire after thousands of years of squabbling and in fighting degenerated their society.  
+**2982 AK** - Struggles between the Earthkin and Godkin begin.  Conflict over right to rule and citizenship mare relations.  
+**3128 AK, 0 SAGK** - The Earthkin begin leaving the cities en mass.  War breaks out between the Earthkin and Godkin.  
+**1024 SAGK** - The wars between the Earthkin and Godkin finally fizzles out as Godkin establish walled city states and alliances to fend off the Earthkin.  The Earthkin head off into the wilderness to establish new clans and cities.  Their attempts at city building is mostly unsuccessful and many return to savage ways.  
+**1154 SAGK** - A group of Godkin discover the Titan Fortress of Argus Apex.  Their fear takes of the best of them and they retreat.  
+**1160 SAGK** - A massive army of Godkin raid Argus Apex, killing most of the giants inside who were completely unaware of Godkins existence.  
+**3905 SAGK** - Arcane Godkin mages discover dangerous new magic.  They are called high mages.  
+**3912 SAGK** - Godkin cities begin expelling high mages  
+**3930 SAGK** - The high mages establish the three high mage cities, sealing themselves off from the rest of Godkin society.  
+**3956 SAGK** - The first fiend portal opens.  Fiends pour through, killing countless Earthkin and Godkin, destroying hundreds of cities.  
+**4011 SAGK** - The Guardians of Tethra are established to prevent future uses of high magics.  Inquisitors are sent out to hunt down transgressors.  
+**4050 SAGK** - The fiend hunters organize, establishing the Black Order (which later becomes the Black Thumbs) and establishing fiend hunter schools in several cities.  
+**4120 SAGK** - The fiend portal is finally closed  
+**4228 SAGK** - Members of the Black Order, now in positions of leadership cause great disorder which sparks war.  
 **4230 SAGK** - City states begin expelling fiend hunters from society.  The Black Order becomes the Black Thumbs, fiend hunters turned assassins for hire.  
 **4280 SAGK** - The last of the fiend hunters leave, heading off into the harsh wilderness.  
 **4355 SAGK** - Ancient iron dragon Yithmartha accidently revealed herself in Caladen, paranoia spreads quickly  
