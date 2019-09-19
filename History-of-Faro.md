@@ -102,7 +102,7 @@ Casting aside the danger, a group of talented wizards began experimenting with t
 Over the next fifty years, High Mages were one by one cast out of their societies after numerous experiments went horribly awry, some accidentally killing dozens of people.  
 In a single incident referred to as the “ground sink of Parteth”, over 500 people suddenly sank waist deep into the ground.  Most of the people died slow and horrible deaths as people desperately tried to keep them alive and eventual remove them by cutting off their legs.  Only 12 survived.  
 Outrage and shock sent the Godkin into a fit of anger.  The Godkin cities attempted to execute or expel the High Mages but the power the High Mages held was great.  
-Many High Mages fled but a few stayed to try and assert their right as the true masters of the Godkin.  Three cities fell to the High Mages [Mytornak] , ?, and ?.  The outcast High Mages flocked to these towns, strengthening their grip over the inhabitants.  
+Many High Mages fled but a few stayed to try and assert their right as the true masters of the Godkin.  Three cities fell to the High Mages [[Mytornak]] , ?, and ?.  The outcast High Mages flocked to these towns, strengthening their grip over the inhabitants.  
 Strict social hierarchies emerged in these cities meant to cultivate new wizards.  
 Today, these cities remain under the influence of the High Mages.  The tension remains high with the outside world but the distance and potential for real destruction has prevented any real conflict.
 
