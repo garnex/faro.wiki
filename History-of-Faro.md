@@ -1,17 +1,16 @@
-# General History
 
-## Timeline
+# Timeline
 **BGE** - Before Godkin, Earthkin
  
 **AK** - Age of the Kin
 
 **SAGK** - Second Age of the Godkin
 
-100,000 BGE - First recorded history of Giants.  Oral history describes tribal behavior.  
-20,000 BGE - Massive cities filled with hundreds of thousands Giants spring up all over the world.  Giants master arcane magic  
-15,000 BGE - Giants begin the great awakening.  Og ascends to godhood.  
-14,500 BGE - Og helps the first First children ascend to godhood  
-14,000 BGE - Giants begin to master divine magic  
+**100,000 BGE** - First recorded history of Giants.  Oral history describes tribal behavior.  
+**20,000 BGE** - Massive cities filled with hundreds of thousands Giants spring up all over the world.  Giants master arcane magic  
+**15,000 BGE** - Giants begin the great awakening.  Og ascends to godhood.  
+**14,500 BGE** - Og helps the first First children ascend to godhood  
+**14,000 BGE** - Giants begin to master divine magic  
 11,000 BGE - The First children help six new giant gods ascend, the gods of destruction  
 10,750 BGE - The gods of destruction begin forming dragons from fire and stone.  Betrayed, Og leaves.  
 10,000 BGE - The war with the dragons begins.  The giants start construction of 100 Titan Fortresses, meant as the ultimate protection from dragons.   
@@ -34,18 +33,18 @@
 4050 SAGK - The fiend hunters organize, establishing the Black Order (which later becomes the Black Thumbs) and establishing fiend hunter schools in several cities.  
 4120 SAGK - The fiend portal is finally closed  
 4228 SAGK - Members of the Black Order, now in positions of leadership cause great disorder which sparks war.  
-4230 SAGK - City states begin expelling fiend hunters from society.  The Black Order becomes the Black Thumbs, fiend hunters turned assassins for hire.  
-4280 SAGK - The last of the fiend hunters leave, heading off into the harsh wilderness.  
-4355 SAGK - Ancient iron dragon Yithmartha accidently revealed herself in Caladen, paranoia spreads quickly  
-4359 SAGK - Nobles suspect of being dragons are tried and executed en mass in numerous cities.  Several cities strip all power from royalty, choosing other forms of government instead.  
-4360 SAGK - A second fiend portal is opened  
-4365 SAGK - Nobles reassert control through the use of wealth, fear and power as fiends start appearing everywhere.  
-4369 SAGK - Some cities legalize fiend hunter guilds as a way to combat the increasing threat.  The new guilds are closely watched and rigidly controlled.  Few take up the call.  Mercenary guilds take a different approach and offer protective services to nobles.   
-4380 SAGK - Mercenary guilds amass power in several cities  
-4407 SAGK - The Guardians of Tethra discover the source of the new fiend portal and call upon all to help close it  
-4409 SAGK - An army amasses to destroy the fiend portal in Vago  
+**4230 SAGK** - City states begin expelling fiend hunters from society.  The Black Order becomes the Black Thumbs, fiend hunters turned assassins for hire.  
+**4280 SAGK** - The last of the fiend hunters leave, heading off into the harsh wilderness.  
+**4355 SAGK** - Ancient iron dragon Yithmartha accidently revealed herself in Caladen, paranoia spreads quickly  
+**4359 SAGK** - Nobles suspect of being dragons are tried and executed en mass in numerous cities.  Several cities strip all power from royalty, choosing other forms of government instead.  
+**4360 SAGK** - A second fiend portal is opened  
+**4365 SAGK** - Nobles reassert control through the use of wealth, fear and power as fiends start appearing everywhere.  
+**4369 SAGK** - Some cities legalize fiend hunter guilds as a way to combat the increasing threat.  The new guilds are closely watched and rigidly controlled.  Few take up the call.  Mercenary guilds take a different approach and offer protective services to nobles.   
+**4380 SAGK** - Mercenary guilds amass power in several cities  
+**4407 SAGK** - The Guardians of Tethra discover the source of the new fiend portal and call upon all to help close it  
+**4409 SAGK** - An army amasses to destroy the fiend portal in Vago  
 
-## History
+# History
 Long ago, titan giants ruled the world.  Massive giant cities spotted the land.  Some ascended to godhood, becoming the first gods.  Others mastered the divine and arcane arts.  For 10,000 year, giants ruled unchecked.
 
 The gods, long detached from their origins and tired of new giants attempting to find their place amongst the already crowded gods decided to end the giants reign by creating giant killers, dragons.
