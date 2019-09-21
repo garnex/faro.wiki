@@ -1,15 +1,13 @@
 # Description
-Corkith consists of a small human town, Candale, a halfling farming community, Caywood Hill, a human and halfling fishing village, Farnsburrow, a underground dwarven city, Axendown and a high elven city, Lithline.
+Corkith consists of a small human town, Candale, a halfling farming community, Farnsburrow, a human and halfling fishing village, Caywood Hill, a underground dwarven city, Axendown and a high elven city, Lithline.
 
 The area was first settled over 700 years ago by a small group of Godkin led by Arik Godwin, a philosopher who established a system of honoring duty that elevates those who serve community.
 In Corkith, honor is more valuable than the fines jewel as not only do you become a pillar of your community, others are obligated to serve and provide for you as a sign of respect.  Arik said, “Respect is paid where respect is due.”
 
-
-
 # Settlements
 ## Candale
 The town built a 20ft tall palisade around the town 200 years ago to keep fiends out of town.  It’s being slowly replaced by a stone wall, which spans further out from the original enclosure.
-Outside of the walls are large fields of barley, sorghum, lemon and orange orchards, almond and fig trees, as well as two pig farms and a several large herds of sheep.
+Outside of the walls are large fields of barley, sorghum, lemon and orange orchards, almond and fig trees, as well as pig farms and large herds of sheep.
 
 The town produces, barley, sorghum, preserved lemons, orange honey marmalade, almonds, dried figs, sheep’s milk cheese, wool and salt.
 
@@ -26,6 +24,13 @@ The Console wing is where all city business convines.  The console meets here an
 
 This two story inn in Candale sits right next to the docks.  It acts as a rest home for travellers and an eatery and tavern to the locals.
 
+## Caywood Hill
+Caywood Hill is a small human and halfling fishing village north of Caywood Hill near the Brandywine Hills.  The village sits on a small peninsula and sports a 10ft high wood palisade that stretches the width, keeping it safe from outside forces.  The seaside of the city sports a large dock as the main occupation of the village is fishing.  Beyond the wall are several small salt farms and a large logging camp.
+
+## Farnsburrow
+
+## Axendown
+## Lithline
 
 # People
 ## Corkith Console
