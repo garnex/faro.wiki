@@ -27,7 +27,19 @@ This two story inn in Candale sits right next to the docks.  It acts as a rest h
 ## Caywood Hill
 Caywood Hill is a small human and halfling fishing village north of Caywood Hill near the Brandywine Hills.  The village sits on a small peninsula and sports a 10ft high wood palisade that stretches the width, keeping it safe from outside forces.  The seaside of the city sports a large dock as the main occupation of the village is fishing.  Beyond the wall are several small salt farms and a large logging camp.
 
+### Places
+**The Black Hook**
+
+The local tavern and inn.
+
+### Culture
+Caywood Hill's people are generally laid back except when it comes to fishing, which they are extremely serious about.  Good weather means good fishing and the town bustles with activity in the early morning as the fishing boats set sail.  After a long day of fishing, The Black Hook tavern is filled with cheerful fishermen looking for a few pints of mead.
+
 ## Farnsburrow
+Farnsburrow is a halfling village on the southern side of Mighty Sow river.  The center of the village is only a handful of craftsmen shops because most of the buildings are farms spread out over the countryside.  The homes are all built into hills and have heavily re-enforced doors and windows that keep them safe from fiend attacks.
+
+### Culture
+The halflings of Farnsburrow are hearty, fun loving and enjoy festivals, of which they have 30 a year.  
 
 ## Axendown
 ## Lithline
