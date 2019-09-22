@@ -42,7 +42,18 @@ Farnsburrow is a halfling village on the southern side of Mighty Sow river.  The
 The halflings of Farnsburrow are hearty, fun loving and enjoy festivals, of which they have 30 a year.  
 
 ## Axendown
+Axendown is an underground city of dwarves in the Brandywine Hills.  Being underground makes the city ideal for protection against incursions from fiends.  The entrances are protected by massive stone doors.  The homes inside of Axendown are dug directly into the stone, making each home a fortress in itself.  
+The dwarves of Axendown mine for coal and copper, farm for mushrooms and moss and produce exquisite craft goods.
+
+### Culture
+Unlike other parts of Corkith, there are no long term residences except for dwarves.  This is due to the nature of living underground, which is extremely uncomfortable to everyone except dwarves.  The dwarves are good natured but stubborn and self sure.  
+The dwarves of Axendown tend to worship Caca as their view loyalty and servitude as ideal traits.
+
 ## Lithline
+Lithline is a high elven city that sits on the southern shores of the Mighty Sow River next to a large forest.  The city is constructed atop a near vertical plateau with well protected roads leading up to the city itself.  The buildings of Lithline are tall stone towers, each denoting the longevity of the families that live inside.  Outside of the city in the forest a small community of forest elves live high up the trees and tend to the wildlife in the forest.  Lithline produces fruit, wood and stone as well as having the only academy of magic in the region.
+
+### Culture
+Elves from Lithline are thoughtful and fair, emphasizing unity and cooperation.  
 
 # People
 ## Corkith Console
