@@ -114,6 +114,21 @@ In Corkith, honor is more valuable than gold as not only do you become a pillar 
 
 The people of Corkith are prideful, strong and impress a strong sense of responsibility on all those in their community.  Sometimes this means performing a trade or duty you are good at but don’t like or putting yourself in the way of danger for the sake of your town.
 
-When each person in town comes of age, they must earn their right to become citizens and part of the community.  If you fail to earn the respect of the community, not only are you banished from the city but your family is shamed until they disown you.  As Arik said, “The world is a harsh place and only the strong shall persevere”.
-Earning respect in the community is tough.  For some it means 10 to 20 years of servitude to your craft.  Others head out and journey to find things that greatly improve society or protect it from harm.  Once you have taken your “Oath of Citizenship” (your promise that shall earn you respect), it must be done until it is complete or banishment is your punishment.  “Your rights reflect your word”.
+When each person in Corkith comes of age, they must choose to become either a plebeians or a citizen.
+
+To become a citizen, a person must earn the respect of the community by performing an act of servitude that greatly benefits Corkith.  If you fail to earn the respect of the community, you become a plebeians for a period of no less than 30 years.  As Arik said, “The world is a harsh place and only the strong shall persevere”.
+Earning respect in the community is tough.  For some it means 5 to 10 years of servitude to your craft.  Others head out and journey to find things that greatly improve society or protect it from harm.  Once you have taken your “Oath of Citizenship” (your promise that shall earn you respect), it must be done until it is completed.  “Your rights reflect your word”.
 Of course you are not on your own.  The community supports you on your quest as best it can.
+
+
+## Government
+Corkith is run by the Corkith console.  Each member of the console is a citizen and part of the Patrician, or the ruling families, of Corkith.  Patricians create laws, issue edicts, act as judges and may appoint individuals to positions of authority.  There is always one one Patrician from each settlement and one additional for the high consoler.
+
+Below the Patricians are the citizens.  Any citizen who holds the contract of a plebeian is called a Dominus, a title of rulership and ownership.  Citizens can own land, vote, may become Dominus' or Patricians and may employ, rent to and tax peasants.  Citizens, Dominus and Patricians are responsible for all plebeians and are compelled to serve in the military should a conflict break out.
+
+Th lowest class is the plebeians.  Plebeians may not own land, vote nor hold titles of nobility.  They are bound to a Dominus who employs and protects them.  Plebeians contract with a Dominus for a period of 10 years after which they may choose a new Dominus.  
+
+
+
+
+
