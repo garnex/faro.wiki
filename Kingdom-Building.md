@@ -266,10 +266,27 @@ Workers: 1 family
 Bonus: +1 economy, +1 stability
 
 # Military
+**Archers**  
+Training: 1000 sp, 10 weeks  
+Requirements: Fletcher, Bowyer  
+Workers: 4 families  
+Bonus: Defense +2, Economy -1
+
+**Armored Guard**  
+Training: 2000 sp, 10 weeks  
+Requirements: Weaponsmith, Armorsmith  
+Workers: 2 families  
+Bonus: Defense +2, Stability +1, Economy -1
+
 **Armorsmith**  
 Construction: 10000 sp, 6 weeks  
 Workers: 1 family  
 Bonus: +1 defense
+
+**Barracks**  
+Construction: 10000 sp, 10 weeks  
+Requirements: Brick Maker  
+Bonus: Defense +2
 
 **Bowyer**  
 Construction: 10000 sp, 6 weeks  
@@ -280,6 +297,23 @@ Bonus: +1 defense
 Construction: 10000 sp, 6 weeks  
 Workers: 1 family  
 Bonus: +1 defense
+
+**Mercenaries**  
+Training: 2000 sp  
+A band of 10 heavily armed mercenaries.  
+Bonus: Economy -3, stability -2, Defense +2
+
+**Scouts**  
+Training: 2000 sp, 10 weeks  
+Requirements: Fletcher, Bowyer, Tanner  
+Workers: 2 families  
+Bonus: Defense +2, Stability +1, Economy -1
+
+**Sherriff/Guard captain/constable**  
+Training: 5000 sp, 10 weeks  
+Requirements: Weaponsmith, Armorsmith  
+Workers: 1 family  
+Bonus: Defense +3, Stability +2, Economy -2
 
 **Weaponsmith**  
 Construction: 10000 sp, 6 weeks  
@@ -310,8 +344,20 @@ Bonus: +1 economy
 Workers: 1 family  
 +1 stability
 
-Thatchers/roofers
+**Thatchers/roofers**  
 Workers: 1 family
 
+## General Laborers
+General Laborers provide much needed services for the community but are only a drag on the economy.  You only need to create general laborers when the townsfolk ask otherwise they give no benefit (but still cost -1 economy).  Each general laborer requires 2 families and creates -1 economy, +1 stability with no cost.  Below are some general laborers.
+* Washers
+* Water bearers
+* Porters
+* Courier/messengers
+* Ratcatchers
+* Mudlark/scavengers
+* Carriage drivers
+
+## Build Crews
+A Build Crew consists of 3 families.  The build time is calculated in build crew time.  You can build one building at a time with one build crew.  Creating a building includes the time needed to prepare the land and acquire the supplies needed to create the building.
 
 
