@@ -5,6 +5,7 @@ A town has three attributes that describe the wellness of the kingdom, economy, 
 Economy represents the overall wealth created by its populous.  The higher the economy modifier, the more money can be made.  Each time an economy check is rolled, if the roll is lower than the DC, then the government is in debt.  Additional money can be pulled from the economy store or points can be purchased for 5000 sp per.  If the roll fails, the difference is added to the stability DC.  
 If the roll is higher than the economy DC, the difference can be added to economy store.
 The economy score initially starts at 0.
+Every 4 families cause -1 economy.
 
 Economy checks are rolled four times a year.  The DC for economy is 15 + 1 x (hundreds of people).
 
@@ -147,8 +148,8 @@ Workers: 1 educated family
 Bonus: +2 stability, -1 economy
 
 **Lumber Mill**  
-Construction: 2000 sp, 2 weeks  
-Workers: 1 family  
+Construction: 10000 sp, 2 weeks  
+Workers: 2 families  
 Bonus: +1 economy
 
 **Metal Mine**  
