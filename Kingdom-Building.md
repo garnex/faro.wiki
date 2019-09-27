@@ -35,7 +35,7 @@ Cost: +2 stability, -1 economy
 Construction: 1000 sp, 2 weeks  
 Farm Types: Sheep, Goats, Horses, Chickens, Pigs  
 Workers: 2 families  
-Bonus: +1 economy, +1 stability
+Bonus: +1 economy
 
 **Apothecary/pharmacist**  
 Construction: 10000 sp, 5 weeks  
@@ -112,10 +112,10 @@ Bonus: +1 stability
 Construction: 1000 sp, 2 weeks  
 Farm Types: Wheat, Barley, Sorghum, Vegetables, Rapeseed Oil, Cotten, Flax, Hemp  
 Workers: 2 families  
-Bonus: +1 economy, +1 stability
+Bonus: +1 economy
 
 **Gardens**  
-Construction 5000 sp, 8 weeks  
+Construction 15000 sp, 8 weeks  
 Bonus: +3 stability, -1 economy
 
 **General Store**  
@@ -145,7 +145,7 @@ Bonus: Houses 1 family, +2 stability
 Construction 50000 sp, 15 weeks  
 Requirements: Parchment maker  
 Workers: 1 educated family  
-Bonus: +2 stability, -1 economy
+Bonus: +2 stability, -1 economy, Educates People
 
 **Lumber Mill**  
 Construction: 10000 sp, 2 weeks  
