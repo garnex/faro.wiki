@@ -159,7 +159,7 @@ Workers: 2 families
 Bonus: +2 economy
 
 **Mill**  
-Construction: 2000 sp, 8 weeks  
+Construction: 10000 sp, 8 weeks  
 Requires: Wheat farm or Barley farm  
 Workers: 1 family  
 Bonus: +1 stability
