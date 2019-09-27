@@ -282,7 +282,7 @@ Bonus: Defense +2, Stability +1, Economy -1
 **Armorsmith**  
 Construction: 10000 sp, 6 weeks  
 Workers: 1 family  
-Bonus: +1 defense
+Bonus: Defense +1
 
 **Barracks**  
 Construction: 10000 sp, 10 weeks  
@@ -292,12 +292,17 @@ Bonus: Defense +2
 **Bowyer**  
 Construction: 10000 sp, 6 weeks  
 Workers: 1 family  
-Bonus: +1 defense
+Bonus: Defense +1
 
 **Fletcher**  
 Construction: 10000 sp, 6 weeks  
 Workers: 1 family  
-Bonus: +1 defense
+Bonus: Defense +1
+
+**Guards**  
+Construction: 500 sp, 10 weeks  
+Workers: 4 families  
+Bonus: Defense +1, Economy -1 
 
 **Mercenaries**  
 Training: 2000 sp  
