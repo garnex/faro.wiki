@@ -320,20 +320,14 @@ Construction: 10000 sp, 6 weeks
 Workers: 1 family  
 Bonus: +1 defense
 
-
-
-
-
-
-
 # Professionals
 **Carpenter/Wood worker**  
 Workers: 1 family  
-+1 stability
+Bonus: -1 Economy
 
 **Clay mason**  
 Workers: 1 family  
-+1 stability
+Bonus: -1 Economy
 
 **Hunter, Trapper, Forager**  
 Training: 100 sp, 1 week  
@@ -342,10 +336,11 @@ Bonus: +1 economy
 
 **Stone mason**  
 Workers: 1 family  
-+1 stability
+Bonus: -1 Economy
 
 **Thatchers/roofers**  
 Workers: 1 family
+Bonus: -1 Economy
 
 ## General Laborers
 General Laborers provide much needed services for the community but are only a drag on the economy.  You only need to create general laborers when the townsfolk ask otherwise they give no benefit (but still cost -1 economy).  Each general laborer requires 2 families and creates -1 economy, +1 stability with no cost.  Below are some general laborers.
