@@ -24,12 +24,66 @@ Fiend attacks, problems with bandits, better trade and general happiness can all
 
 Stability checks are rolled four times a year.  Stability modifier starts at 0.  To stability DC is 15 + 1 x (hundreds of people). 
 
+# Physical Defenses
+Walls can be placed on the edge of any structure.  A wall is only effective if it completely encircles an area and contains a gate.
+
+**Wood Palisade**  
+Construction: 500 sp/square, 1 week/square  
+Bonus: +3 defense
+
+**Wood Gate**  
+Construction: 1000, 2 weeks
+
+**30ft Wood Watchtower**  
+Construction: 1000, 3 weeks
+Bonus: +1
+
+**10 ft brick wall**  
+Construction: 2000 sp/square, 2 weeks/square  
+Requirements: Brick Maker  
+Bonus: +5
+
+**Brick Gate**  
+Requirements: Brick Maker  
+Construction: 4000, 4 weeks
+
+**30ft Brick Watchtower**  
+Construction: 7000, 7 weeks  
+Requirements: Brick Maker  
+Bonus: +2
+
+**15ft stone wall**  
+Construction: 5000 sp/square, 3 weeks/square
+Requirements: Stone Quarry  
+Bonus: +7
+
+**20ft stone wall**  
+Construction: 8000 sp/square, 4 weeks/square
+Requirements: Stone Quarry  
+Bonus: +10
+
+**Stone Gate**  
+Construction: 14000 sp, 8 weeks
+Requirements: Stone Quarry  
+Bonus: +1
+
+**Fortified Stone Gate**  
+Construction: 20000 sp, 12 weeks
+Requirements: Stone Quarry  
+Workers: 2 Guard units  
+Bonus: +3
+
+**30ft Stone Watchtower**  
+Construction: 14000, 8 weeks  
+Requirements: Stone Quarry  
+Bonus: +3
+
 # Buildings
 **Academic/scribe**  
 Construction: 10000 sp, 5 weeks  
 Requirements: Parchment maker  
 Workers: 1 educated family  
-Cost: +2 stability, -1 economy
+Bonus: +2 stability, -1 economy
 
 **Animals Farm**  
 Construction: 1000 sp, 2 weeks  
