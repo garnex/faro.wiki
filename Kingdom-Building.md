@@ -359,6 +359,6 @@ General Laborers provide much needed services for the community but are only a d
 * Carriage drivers
 
 ## Build Crews
-A Build Crew consists of 3 families.  The build time is calculated in build crew time.  You can build one building at a time with one build crew.  Creating a building includes the time needed to prepare the land and acquire the supplies needed to create the building.
+A Build Crew consists of 2 families.  If a family or multiple families are required to operate the building, they can help construct the building.  The build time is calculated in build crew time.  You can build one building at a time with one build crew.  Creating a building includes the time needed to prepare the land and acquire the supplies needed to create the building.
 
 
