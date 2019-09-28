@@ -26,3 +26,5 @@ He is often portrayed as a large giant wearing scholarly robes reading a scroll 
 ## Commandments
 * Create, inspire, and find beauty in all that you do.
 * Follow the echoes of lost magics, forgotten sites, and ancient art, for within these lie the Anakim’s first works.
+* Uphold and teach the importance of reason, perception, and truth in guiding one’s emotions and path.
+* Condemn those who lie, even among your allies, for evil folk gain power when their followers obscure the truth. Never stoop to the level of liars.
