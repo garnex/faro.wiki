@@ -24,3 +24,8 @@ His pure desire for love granted him god hood.  As a god, he cares little for mo
 In one infamous case, a mortal human named Cassius fell madly in love with a princess whom he was forbidden to marry.  Nephilim helped Cassius raise a grand army to besiege the princesses home.  Dozens of battles later and months into the besiegement, Cassius’ heart changed and he became obsessed with capturing the city to take power.  Nephilim, seeing this as a betrayal, abandoned Cassius and helped his enemy bring a swift and brutal end to Cassius’ life.
 
 As a god of passion his passion is love and lust.
+
+## Commandments
+* Seize your own destiny by pursuing your passions.
+* Let the shadows protect you from the burning light of fanatical lawbringers and the absolute darkness of evil.
+* Walk unbridled and untethered, finding and forging new memories and experiences.
