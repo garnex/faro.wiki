@@ -4,7 +4,7 @@
 
 **Alignment**: NE
 
-**Worshipers Alignment**: CE, CN, N, NE, LE
+**Worshipers Alignment**: CE, NE, LE
 
 **Worshipers**: Necromancers, Evil Leaders, Cultists
 
@@ -25,3 +25,8 @@ After he ascended he taught his followers about undeath and how one consume anot
 His actions brought about the undead, who torment the loss of their soul and prey upon the innocent in an attempt to find their soul.
 
 It is said that Rephaite follows us all our entire lives, waiting to prey upon our souls at the moment of death.  Many rituals have been developed to prevent your soul from being trapped by Rephaite upon death.
+
+## Commandments
+* Seek and exalt places where no light touches.
+* Revel in the pain you inflict upon others, and relish the pain you suffer yourself as an offering to the Crawling King.
+* Imprison those who cannot resist you, and drag all life into the darkness.
