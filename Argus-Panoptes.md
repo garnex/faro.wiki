@@ -21,3 +21,8 @@ Argus was the most loyal servant and guard of a hundred kings.  He lived an incr
 
 Argus instructs his followers to maintain a strictly disciplined life of temperance, solitude and watchfulness.
 He is often referred to as the watchmen of the gods for his insight and foresight into things to yet to come.
+
+## Commandments
+* Bravery above all. There is no glory in cowardice.
+* Strength is the path to greatness, but greatness is the responsible use of strength.
+* A life of temperance and discipline will help you endure the long watch that is life.
