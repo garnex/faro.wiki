@@ -21,4 +21,4 @@ Fachen was born a mutated giant with only a single leg, a single arm and a singl
 
 ## Commandments
 * Remain stoic and tenacious in the face of oppression.
-* Rise against tyranny. Fight for the freedom of your- self and others when you can, and inspire others to fight when you cannot.
+* Rise against tyranny. Fight for the freedom of yourself and others when you can, and inspire others to fight when you cannot.
