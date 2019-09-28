@@ -25,7 +25,7 @@ Fiend attacks, problems with bandits, better trade and general happiness can all
 Stability checks are rolled four times a year.  Stability modifier starts at 0.  To stability DC is 15 + 1 x (hundreds of people). 
 
 # Physical Defenses
-Walls can be placed on the edge of any structure.  A wall is only effective if it completely encircles an area and contains a gate.
+Walls can be placed on the edge of any structure.  A wall is only effective if it completely encircles an area and contains a gate.  Any structure outside of a wall is susceptible to being destroyed should a invasion occur.
 
 **Wood Palisade**  
 Construction: 500 sp/square, 1 week/square  
