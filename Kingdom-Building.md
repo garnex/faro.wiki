@@ -32,293 +32,344 @@ Construction: 500 sp/square, 1 week/square
 Bonus: +3 defense
 
 **Wood Gate**  
-Construction: 1000, 2 weeks
+Construction: 1000, 2 weeks  
+Size: 1
 
 **30ft Wood Watchtower**  
 Construction: 1000, 3 weeks
-Bonus: +1
+Bonus: +1 defense  
+Size: 1
 
 **10 ft brick wall**  
 Construction: 2000 sp/square, 2 weeks/square  
 Requirements: Brick Maker  
-Bonus: +5
+Bonus: +5 defense
 
 **Brick Gate**  
 Requirements: Brick Maker  
-Construction: 4000, 4 weeks
+Construction: 4000, 4 weeks  
+Size: 1
 
 **30ft Brick Watchtower**  
 Construction: 7000, 7 weeks  
 Requirements: Brick Maker  
-Bonus: +2
+Bonus: +2 defense  
+Size: 1
 
 **15ft stone wall**  
 Construction: 5000 sp/square, 3 weeks/square
 Requirements: Stone Quarry  
-Bonus: +7
+Bonus: +7 defense
 
 **20ft stone wall**  
 Construction: 8000 sp/square, 4 weeks/square
 Requirements: Stone Quarry  
-Bonus: +10
+Bonus: +10 defense
 
 **Stone Gate**  
 Construction: 14000 sp, 8 weeks
 Requirements: Stone Quarry  
-Bonus: +1
+Bonus: +1 defense  
+Size: 1
 
 **Fortified Stone Gate**  
 Construction: 20000 sp, 12 weeks
 Requirements: Stone Quarry  
 Workers: 2 Guard units  
-Bonus: +3
+Bonus: +3 defense  
+Size: 2
 
 **30ft Stone Watchtower**  
 Construction: 14000, 8 weeks  
 Requirements: Stone Quarry  
-Bonus: +3
+Bonus: +3 defense  
+Size: 1
 
 # Buildings
 **Academic/scribe**  
 Construction: 10000 sp, 5 weeks  
 Requirements: Parchment maker  
 Workers: 1 educated family  
-Bonus: +2 stability, -1 economy
+Bonus: +2 stability, -1 economy  
+Size: 1
 
 **Animals Farm**  
 Construction: 1000 sp, 2 weeks  
 Farm Types: Sheep, Goats, Horses, Chickens, Pigs  
 Workers: 2 families  
-Bonus: +1 economy
+Bonus: +1 economy  
+Size: 4
 
 **Apothecary/pharmacist**  
 Construction: 10000 sp, 5 weeks  
 Workers: 1 educated family  
-Bonus: +2 stability, -2 economy
+Bonus: +2 stability, -2 economy  
+Size: 1
 
 **Bakery**  
 Construction: 5000 sp, 3 weeks  
 Requires: Mill and wheat farm  
 Workers: 1 family  
-Bonus: +1 economy
+Bonus: +1 economy  
+Size: 1
 
 **Beekeeper**  
 Construction: 500 sp, 1 week  
 Workers: 1 family  
-Bonus: +1 economy
+Bonus: +1 economy  
+Size: 1
 
 **Blacksmith**  
 Construction: 10000 sp, 6 weeks  
 Workers: 1 family  
-Bonus: +1 economy
+Bonus: +1 economy  
+Size: 1
 
 **Brewer**  
 Construction: 4000 sp, 3 weeks  
 Requires: Wheat farm, Cooper or Pottershop  
 Workers: 1 family  
-Bonus: +1 economy, +1 stability
+Bonus: +1 economy, +1 stability  
+Size: 1
 
 **Brick Maker**  
 Construction: 3000 sp, 2 weeks  
 Workers: 1 family  
-Cost: +1 economy
+Bonus: +1 economy  
+Size: 1
 
 **Brothel**  
 Construction: 5000 sp, 3 weeks	 				
 Workers: 1 family  
-Bonus: +2 economy, -1 stability
+Bonus: +2 economy, -1 stability  
+Size: 1
 
 **Butchershop**  
 Construction: 2000 sp, 3 weeks  
 Requirements: Animal Farm  
 Workers: 1 family  
-Cost: +1 stability, +1 economy
+Bonus: +1 stability, +1 economy  
+Size: 1
 
 **Candle Maker**  
 Construction: 1000 sp, 2 weeks  
 Requires: Beekeeper  
 Workers: 1 family  
-Bonus: +1 economy
+Bonus: +1 economy  
+Size: 1
 
 **Cartographer**  
 Construction: 5000 sp, 3 weeks  
 Requirements: Lumber Mill  
 Workers: 1 educated family  
-Bonus: Local maps, trade routes, -1 economy
+Bonus: Local maps, trade routes, -1 economy  
+Size: 1
 
 **Cobbler (shoes)**  
 Construction: 5000 sp, 3 weeks  
 Requirements: Tanner  
 Workers: 1 family  
-Bonus: +1 economy
+Bonus: +1 economy  
+Size: 1
 
 **Cooper (barrel maker)**  
 Construction: 3000 sp, 3 weeks  
 Workers: 1 family  
-Bonus: +1 economy
+Bonus: +1 economy  
+Size: 1
 
 **Dump**  
 Construction: free, 1 week  
 Workers: 1 family  
-Bonus: +1 stability
+Bonus: +1 stability  
+Size: 4
 
 **Farm**  
 Construction: 1000 sp, 2 weeks  
 Farm Types: Wheat, Barley, Sorghum, Vegetables, Rapeseed Oil, Cotten, Flax, Hemp  
 Workers: 2 families  
-Bonus: +1 economy
+Bonus: +1 economy  
+Size: 4
 
 **Gardens**  
 Construction 15000 sp, 8 weeks  
-Bonus: +3 stability, -1 economy
+Bonus: +3 stability, -1 economy  
+Size: 6
 
 **General Store**  
 Construction: 2000 sp, 3 weeks  
 Workers: 1 family  
-Cost: +1 stability, +1 economy
+Bonus: +1 stability, +1 economy  
+Size: 1
 
 **Guildhall**  
-Construction: 15000 sp, 10 weeks
+Construction: 15000 sp, 10 weeks  
+Size: 1
 
 **House (Small)**  
 Construction: 500 sp, 1 week  
 Requirements: Lumber Mill, Thatcher/Roofer  
-Bonus: Houses 1 family
+Bonus: Houses 1 family  
+Size: 1/4
 
 **House (Medium)**  
 Construction: 1500 sp, 3 weeks  
 Requirements: Brick Maker, Thatcher/Roofer  
-Bonus: Houses 1 family, +1 stability
+Bonus: Houses 1 family, +1 stability  
+Size: 1
 
 **House (Large)**  
 Construction: 5000 sp, 5 weeks  
 Requirements: Stone quarry, Thatcher/Roofer  
-Bonus: Houses 1 family, +2 stability
+Bonus: Houses 1 family, +2 stability  
+Size: 2
 
 **Library**  
 Construction 50000 sp, 15 weeks  
 Requirements: Parchment maker  
 Workers: 1 educated family  
-Bonus: +2 stability, -1 economy, Educates People
+Bonus: +2 stability, -1 economy, Educates People  
+Size: 1
 
 **Lumber Mill**  
 Construction: 10000 sp, 2 weeks  
 Workers: 2 families  
-Bonus: +1 economy
+Bonus: +1 economy  
+Size: 2
 
 **Metal Mine**  
 Mine Types: copper, tin, silver, gold, coal  
 Construction: 20000 sp, 6 weeks  
 Workers: 2 families  
-Bonus: +2 economy
+Bonus: +2 economy  
+Size: 4
 
 **Mill**  
 Construction: 10000 sp, 8 weeks  
 Requires: Wheat farm or Barley farm  
 Workers: 1 family  
-Bonus: +1 stability
+Bonus: +1 stability  
+Size: 1
 
 **Orchards**  
 Construction: 1000 sp, 2 weeks  
 Orchard Types: Lemons, Apples, Oranges, Olives, Figs, Almonds, Vineyard  
 Workers: 1 family  
-Bonus: +1 economy, +1 stability
+Bonus: +1 economy, +1 stability  
+Size: 4
 
 **Parchment maker**  
 Construction: 5000 sp, 3 weeks  
 Workers: 1 family  
-Bonus: +1 stability
+Bonus: +1 stability  
+Size: 1
 
 **Pottershop**  
 Construction: 2000 sp, 2 weeks  
 Workers: 1 family  
-Bonus: +1 stability
+Bonus: +1 stability  
+Size: 1
 
 **Preserver (pickler)**  
 Construction: 4000 sp, 3 weeks  
 Requires: Vegetable farm, Pottershop  
 Workers: 1 family  
-Bonus: +1 economy
+Bonus: +1 economy  
+Size: 1
 
 **Rope Maker** 
 Construction: 3000 sp, 3 weeks  
 Requires: Hemp farm  
 Workers: 1 family  
-Cost: +1 economy
+Bonus: +1 economy  
+Size: 1
 
 **Seamstress/Tailor**  
 Construction: 5000 sp, 3 weeks  
 Requirements: Linen Weaver, Cotton Weaver, Wool Weaver  
 Workers: 1 family  
-Cost: +2 economy
+Bonus: +2 economy  
+Size: 1
 
 **Shrine**  
 Construction: 10000 sp, 8 weeks  
 Requirements: Stone quarry  
-Cost: +1 stability, -1 economy
+Bonus: +1 stability, -1 economy  
+Size: 1
 
 **Soap maker**  
 Construction: 5000 sp, 3 weeks  
 Workers: 1 family  
-Cost: +1 stability
+Bonus: +1 stability  
+Size: 1
 
 **Stone Quarry**  
 Construction: 20000 sp, 6 weeks  
 Workers: 2 families  
-+2 economy
+Bonus: +2 economy  
+Size: 1
 
 **Tanner**  
 Construction: 3000 sp, 3 weeks  
 Requires: Sheep, Goat or Pig farm  
 Workers: 1 family  
-Bonus: +1 economy
+Bonus: +1 economy  
+Size: 1
 
 **Tavern/Inn**   
 Construction: 20000 sp, 8 weeks  
 Workers: 1 family  
-Bonus: +1 stability, +1 economy
+Bonus: +1 stability, +1 economy  
+Size: 2
 
 **Tax collector**  
 Construction: 2000 sp, 2 weeks  
 Requirements: Parchment maker  
 Workers: 1 educated family  
-Bonus: -1 stability, +3 economy
+Bonus: -1 stability, +3 economy  
+Size: 1
 
-**Teacher**  
+**School**  
 Construction: 5000 sp, 3 weeks  
 Requirements: Lumber Mill  
 Workers: 1 family  
-Bonus: +1 stability
+Bonus: +1 stability  
+Size: 1
 
 **Temple**  
 Construction: 50000 sp, 15 weeks  
 Requirements: Stone quarry  
 Workers: 1 family  
-Bonus: +3 stability, -1 economy
+Bonus: +3 stability, -1 economy  
+Size: 4
 
 **Wainwright (wagon maker)**  
 Construction: 5000 sp, 3 weeks  
 Requirements: Lumber Mill, Tanner, Wheelwright  
 Workers: 1 family  
-Bonus: +1 economy, +1 stability
+Bonus: +1 economy, +1 stability  
+Size: 1
 
 **Weaver**  
 Construction: 3000 sp, 3 weeks  
 Requires: Flax farm, Cotton Farm or Sheep Farm  
 Workers: 1 family  
-Bonus: +1 economy
+Bonus: +1 economy  
+Size: 1
 
 **Wheelwright**  
 Construction: 5000 sp, 3 weeks  
 Requirements: Lumber Mill  
 Workers: 1 family  
-Bonus: +1 stability
+Bonus: +1 stability  
+Size: 1
 
 **Winemaker**  
 Construction: 4000 sp, 3 weeks  
 Requires: Vineyard, Cooper or Pottershop  
 Workers: 1 family  
-Bonus: +1 economy, +1 stability
+Bonus: +1 economy, +1 stability  
+Size: 1
 
 # Military
 **Archers**  
@@ -336,22 +387,26 @@ Bonus: Defense +2, Stability +1, Economy -1
 **Armorsmith**  
 Construction: 10000 sp, 6 weeks  
 Workers: 1 family  
-Bonus: Defense +1
+Bonus: Defense +1  
+Size: 1
 
 **Barracks**  
 Construction: 10000 sp, 10 weeks  
 Requirements: Brick Maker  
-Bonus: Defense +2
+Bonus: Defense +2  
+Size: 2
 
 **Bowyer**  
 Construction: 10000 sp, 6 weeks  
 Workers: 1 family  
-Bonus: Defense +1
+Bonus: Defense +1  
+Size: 1
 
 **Fletcher**  
 Construction: 10000 sp, 6 weeks  
 Workers: 1 family  
-Bonus: Defense +1
+Bonus: Defense +1  
+Size: 1
 
 **Guards**  
 Construction: 500 sp, 10 weeks  
@@ -378,7 +433,8 @@ Bonus: Defense +3, Stability +2, Economy -2
 **Weaponsmith**  
 Construction: 10000 sp, 6 weeks  
 Workers: 1 family  
-Bonus: +1 defense
+Bonus: +1 defense  
+Size: 1
 
 # Professionals
 **Carpenter/Wood worker**  
@@ -403,7 +459,7 @@ Workers: 1 family
 Bonus: -1 Economy
 
 ## General Laborers
-General Laborers provide much needed services for the community but are only a drag on the economy.  You only need to create general laborers when the townsfolk ask otherwise they give no benefit (but still cost -1 economy).  Each general laborer requires 2 families and creates -1 economy, +1 stability with no cost.  Below are some general laborers.
+General Laborers provide much needed services for the community but are only a drag on the economy.  You only need to create general laborers when the townsfolk ask otherwise they give no benefit (but still costs -1 economy).  Each general laborer requires 2 families and creates -1 economy, +1 stability with no cost.  Below are some general laborers.
 * Washers
 * Water bearers
 * Porters
