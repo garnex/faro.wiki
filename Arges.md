@@ -1,4 +1,5 @@
 **Power**: Greater Deity, God of Passion
+
 **Title**: Passion of Freedom, The Lightning God
 
 **Alignment**: CN
