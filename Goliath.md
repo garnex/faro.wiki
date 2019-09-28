@@ -25,3 +25,8 @@ He considers fighting side by side with companions during war to be the ultimate
 His love for war should not confused with a love of chaos, in fact Goliath sees war as a means for peace but understands the nature of things will never be one of peace.
 
 As a god of passion his passion is war.
+
+## Commandments
+* Bravery above all. There is no glory in cowardice.
+* Strength is the path to greatness, but greatness is the responsible use of strength.
+* The glory of the Goliath lives through your glory on the battlefield.
