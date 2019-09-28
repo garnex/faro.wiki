@@ -23,4 +23,4 @@ As a god, Cormoran blesses the fields of his followers and occasionally appears 
 
 ## Commandments
 * Defend the weak, bring freedom to those without, and protect the ideals of just order.
-* Spread happiness and help all indulge in life in all it's purity
+* Spread happiness and help all indulge in the purity of life.
