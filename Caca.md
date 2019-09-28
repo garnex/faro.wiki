@@ -23,3 +23,8 @@ He became the trusted hand to two more kings who were both kind and benevolent b
 Caca helps his followers understand the burden of leadership and asks them to appease the troubles of those above them so that they may make between decisions for all.
 
 It is said that Caca can breath fire, which he uses to keep Og warm in the darks days of winter.
+
+## Commandments
+* Alleviate suffering wherever you find it.
+* Bring Caca’s light into places of darkness, showing kindness, mercy, and compassion.
+* Bring liberty to all those who suffer under the oppressive thumb of tyrants.
