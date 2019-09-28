@@ -22,3 +22,7 @@ His thirst for knowledge drove him to spend the kings fortune and conquered doze
 
 Anakim forever searches for new knowledge and rewards those who search as well.  He views knowledge as neither good nor bad but views evil as a pathway away from enlightenment.
 He is often portrayed as a large giant wearing scholarly robes reading a scroll with a dagger as his side.
+
+## Commandments
+* Create, inspire, and find beauty in all that you do.
+* Follow the echoes of lost magics, forgotten sites, and ancient art, for within these lie the Anakim’s first works.
