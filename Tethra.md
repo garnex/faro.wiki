@@ -24,3 +24,8 @@ His prowess for magic was so great that he didn’t understand the dire conseque
 As a god he realized his mistakes as a mortal and bid his followers only cast lesser magic, later referred to as low magic.
 
 He carries an unnamed blade with him that recounts his many achievements and failures should he ever need a reminder.  In addition he is rumored to have associates in realms outside our own and that of the fiends.
+
+## Commandments
+* Unmask those who would destroy Tethra. Learn their secrets and unveil them to the world.
+* Legacy is paramount. To create ideas that last the ages is to change the world for the better.
+* Seek out powers beyond our understanding, wield them, and learn the harness them to bring enlightenment to all.
