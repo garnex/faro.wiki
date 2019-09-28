@@ -27,4 +27,4 @@ It is said that Caca can breath fire, which he uses to keep Og warm in the darks
 ## Commandments
 * Alleviate suffering wherever you find it.
 * Bring Caca’s light into places of darkness, showing kindness, mercy, and compassion.
-* Bring liberty to all those who suffer under the oppressive thumb of tyrants.
+* Bow to the needs of society at all costs, for the needs of many outweigh the needs of one.
