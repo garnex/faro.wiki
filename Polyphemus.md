@@ -1,5 +1,7 @@
 **Power**: Greater Deity, God of Passion
+
 **Title**: Passion of Crafting
+
 **Alignment**: N
 
 **Worshipers Alignment**: Any
@@ -20,3 +22,5 @@ Polyphemus was only born with a single eye and against all odds became a master 
 It is said that he forged a crown for a king so fine that Og helped him ascend just so he could wear the crown.  Polyphemus loved his work and even though he now walks amongst the gods, he still forges the finest tools, arms and armor, all meant for the gods.
 
 Polyphemus instructs his followers to craft the finest items possible, obsessing about the smallest details, accepting nothing but the best.
+
+## Commandments
