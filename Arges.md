@@ -24,3 +24,7 @@ Seeking a true lust for life, he travelled from town to town, bringing merriment
 Og recognizes his vigor and helped him ascend to bring merriment and life to the gods.
 
 He instructs his followers to seek out all that pleasures them and bring joy and happiness to all. 
+
+## Commandments
+* Luck favors the bold. Your fate is your own to grasp, and to do so is to have the Arges behind you.
+* Change is invigorating, help others embrace, create and enjoy change 
