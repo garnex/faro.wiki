@@ -27,65 +27,27 @@ Stability checks are rolled four times a year.  Stability modifier starts at 0. 
 # Physical Defenses
 Walls can be placed on the edge of any structure.  A wall is only effective if it completely encircles an area and contains a gate.  Any structure outside of a wall is susceptible to being destroyed should a invasion occur.
 
-**Wood Palisade**  
-Construction: 500 sp/square, 1 week/square  
-Bonus: +3 defense
+Protection | Requirements | Cost | Construction Time | Size (Squares) | Bonus | Workers 
+-----------|--------------|------|-------------------|----------------|-------|--------
+**Wood Palisade** | - | 500 sp/square | 1 week/square | - | +3 defense | -
+**Wood Gate** | - | 1000 sp | 2 weeks | 1 | - | -
+**30 ft Wood Watchtower** | - | 1000 sp | 3 weeks | 1 | +1 defense | - | 1 Guard unit
+**10 ft brick wall** | Brick Maker | 2000 sp/square | 2 weeks/square | - | +5 defense | -
+**Brick Gate** | Brick Maker | 4000 sp | 4 weeks | 1 | - | 1 Guard unit
+**30 ft Brick Watchtower** | Brick Maker | 7000 sp | 7 weeks | 1 | +2 defense | -
+**15 ft stone wall** | Stone Quarry | 5000 sp/square | 3 weeks/square | - | +7 defense | -
+**20 ft stone wall** | Stone Quarry | 8000 sp/square | 4 weeks/square | - | +10 defense | -
+**Stone Gate** | Stone Quarry | 14000 sp | 8 weeks | 1 | +1 defense | 1 Guard unit
+**Fortified Stone Gate** | Stone Quarry | 20000 sp | 12 weeks | 2 | +3 defense | 2 Guard units
+**30 ft Stone Watchtower** | Stone Quarry | 14000 sp | 8 weeks | 1 | +3 defense | 1 Guard unit
 
-**Wood Gate**  
-Construction: 1000, 2 weeks  
-Size: 1
-
-**30ft Wood Watchtower**  
-Construction: 1000, 3 weeks
-Bonus: +1 defense  
-Size: 1
-
-**10 ft brick wall**  
-Construction: 2000 sp/square, 2 weeks/square  
-Requirements: Brick Maker  
-Bonus: +5 defense
-
-**Brick Gate**  
-Requirements: Brick Maker  
-Construction: 4000, 4 weeks  
-Size: 1
-
-**30ft Brick Watchtower**  
-Construction: 7000, 7 weeks  
-Requirements: Brick Maker  
-Bonus: +2 defense  
-Size: 1
-
-**15ft stone wall**  
-Construction: 5000 sp/square, 3 weeks/square
-Requirements: Stone Quarry  
-Bonus: +7 defense
-
-**20ft stone wall**  
-Construction: 8000 sp/square, 4 weeks/square
-Requirements: Stone Quarry  
-Bonus: +10 defense
-
-**Stone Gate**  
-Construction: 14000 sp, 8 weeks
-Requirements: Stone Quarry  
-Bonus: +1 defense  
-Size: 1
-
-**Fortified Stone Gate**  
-Construction: 20000 sp, 12 weeks
-Requirements: Stone Quarry  
-Workers: 2 Guard units  
-Bonus: +3 defense  
-Size: 2
-
-**30ft Stone Watchtower**  
-Construction: 14000, 8 weeks  
-Requirements: Stone Quarry  
-Bonus: +3 defense  
-Size: 1
 
 # Buildings
+Building | Requirements | Cost | Construction Time | Size (Squares) | Bonus | Workers 
+---------|--------------|------|-------------------|----------------|-------|--------
+**Academic/scribe** | Parchment maker | 10000 sp | 5 weeks | 1 | +2 stability, -1 economy | 1 educated family
+
+
 **Academic/scribe**  
 Construction: 10000 sp, 5 weeks  
 Requirements: Parchment maker  
