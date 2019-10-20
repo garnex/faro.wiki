@@ -27,19 +27,19 @@ Stability checks are rolled four times a year.  Stability modifier starts at 0. 
 # Physical Defenses
 Walls can be placed on the edge of any structure.  A wall is only effective if it completely encircles an area and contains a gate.  Any structure outside of a wall is susceptible to being destroyed should a invasion occur.
 
-Protection | Requirements | Cost | Construction Time | Size (Squares) | Bonus | Workers 
------------|--------------|------|-------------------|----------------|-------|--------
-**Wood Palisade** | - | 500 sp/square | 1 week/square | - | +3 defense | -
-**Wood Gate** | - | 1000 sp | 2 weeks | 1 | - | -
-**30 ft Wood Watchtower** | - | 1000 sp | 3 weeks | 1 | +1 defense | - | 1 Guard unit
-**10 ft brick wall** | Brick Maker | 2000 sp/square | 2 weeks/square | - | +5 defense | -
-**Brick Gate** | Brick Maker | 4000 sp | 4 weeks | 1 | - | 1 Guard unit
-**30 ft Brick Watchtower** | Brick Maker | 7000 sp | 7 weeks | 1 | +2 defense | -
-**15 ft stone wall** | Stone Quarry | 5000 sp/square | 3 weeks/square | - | +7 defense | -
-**20 ft stone wall** | Stone Quarry | 8000 sp/square | 4 weeks/square | - | +10 defense | -
-**Stone Gate** | Stone Quarry | 14000 sp | 8 weeks | 1 | +1 defense | 1 Guard unit
-**Fortified Stone Gate** | Stone Quarry | 20000 sp | 12 weeks | 2 | +3 defense | 2 Guard units
-**30 ft Stone Watchtower** | Stone Quarry | 14000 sp | 8 weeks | 1 | +3 defense | 1 Guard unit
+Protection | Requirements | Cost | Time | Size (Squares) | Bonus | Workers 
+-----------|--------------|------|------|----------------|-------|--------
+**Wood Palisade** | - | 500 sp/square | 1 | - | +3 defense | -
+**Wood Gate** | - | 1000 sp | 2 | 1 | - | -
+**30 ft Wood Watchtower** | - | 1000 sp | 3 | 1 | +1 defense | - | 1 Guard
+**10 ft brick wall** | Brick Maker | 2000 sp/square | 2 | - | +5 defense | -
+**Brick Gate** | Brick Maker | 4000 sp | 4 | 1 | - | 1 Guard
+**30 ft Brick Watchtower** | Brick Maker | 7000 sp | 7 | 1 | +2 defense | -
+**15 ft stone wall** | Stone Quarry | 5000 sp/square | 3 | - | +7 defense | -
+**20 ft stone wall** | Stone Quarry | 8000 sp/square | 4 | - | +10 defense | -
+**Stone Gate** | Stone Quarry | 14000 sp | 8 | 1 | +1 defense | 1 Guard
+**Fortified Stone Gate** | Stone Quarry | 20000 sp | 12 | 2 | +3 defense | 2 Guard
+**30 ft Stone Watchtower** | Stone Quarry | 14000 sp | 8 | 1 | +3 defense | 1 Guard
 
 
 # Buildings
