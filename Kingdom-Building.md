@@ -27,72 +27,32 @@ Stability checks are rolled four times a year.  Stability modifier starts at 0. 
 # Physical Defenses
 Walls can be placed on the edge of any structure.  A wall is only effective if it completely encircles an area and contains a gate.  Any structure outside of a wall is susceptible to being destroyed should a invasion occur.
 
-Protection | Requirements | Cost | Time | Size (Squares) | Bonus | Workers 
------------|--------------|------|------|----------------|-------|--------
-**Wood Palisade** | - | 500 sp/square | 1 | - | +3 defense | -
-**Wood Gate** | - | 1000 sp | 2 | 1 | - | -
-**30 ft Wood Watchtower** | - | 1000 sp | 3 | 1 | +1 defense | - | 1 Guard
-**10 ft brick wall** | Brick Maker | 2000 sp/square | 2 | - | +5 defense | -
-**Brick Gate** | Brick Maker | 4000 sp | 4 | 1 | - | 1 Guard
-**30 ft Brick Watchtower** | Brick Maker | 7000 sp | 7 | 1 | +2 defense | -
-**15 ft stone wall** | Stone Quarry | 5000 sp/square | 3 | - | +7 defense | -
-**20 ft stone wall** | Stone Quarry | 8000 sp/square | 4 | - | +10 defense | -
-**Stone Gate** | Stone Quarry | 14000 sp | 8 | 1 | +1 defense | 1 Guard
-**Fortified Stone Gate** | Stone Quarry | 20000 sp | 12 | 2 | +3 defense | 2 Guard
-**30 ft Stone Watchtower** | Stone Quarry | 14000 sp | 8 | 1 | +3 defense | 1 Guard
+Protection | Requirements | Cost | Time | Size | Bonus | Workers 
+-----------|--------------|------|------|------|-------|--------
+**Wood Palisade** | - | 500sp/square | 1 | - | +3 defense | -
+**Wood Gate** | - | 1000sp | 2 | 1 | - | -
+**30ft Wood Watchtower** | - | 1000sp | 3 | 1 | +1 defense | - | 1 Guard
+**10ft brick wall** | Brick Maker | 2000sp/square | 2 | - | +5 defense | -
+**Brick Gate** | Brick Maker | 4000sp | 4 | 1 | - | 1 Guard
+**30ft Brick Watchtower** | Brick Maker | 7000sp | 7 | 1 | +2 defense | -
+**15ft stone wall** | Stone Quarry | 5000sp/square | 3 | - | +7 defense | -
+**20ft stone wall** | Stone Quarry | 8000sp/square | 4 | - | +10 defense | -
+**Stone Gate** | Stone Quarry | 14000sp | 8 | 1 | +1 defense | 1 Guard
+**Fortified Stone Gate** | Stone Quarry | 20000sp | 12 | 2 | +3 defense | 2 Guard
+**30ft Stone Watchtower** | Stone Quarry | 14000sp | 8 | 1 | +3 defense | 1 Guard
 
 
 # Buildings
-Building | Requirements | Cost | Construction Time | Size (Squares) | Bonus | Workers 
----------|--------------|------|-------------------|----------------|-------|--------
-**Academic/scribe** | Parchment maker | 10000 sp | 5 weeks | 1 | +2 stability, -1 economy | 1 educated family
+Building | Requirements | Cost | Time | Size | Bonus | Workers 
+---------|--------------|------|------|------|-------|--------
+**Scribe** | Parchment maker | 10000sp | 5 | 1 | +2 stability -1 economy | 1 educated family
+**Apothecary** | - | 10000sp | 5 | 1 | +2 stability -2 economy | 1 educated family  
+**Bakery** | Mill | 5000 sp | 3 | 1 | +1 economy | 1 family
+**Beekeeper** | - | 500 sp | 1 | 1 | +1 economy | 1 family
+**Blacksmith** | - | 10000 sp | 6 | 1 | +1 economy | 1 family
+**Brewer** | Wheat and Cooper | 4000 sp | 3 | 1 | 1 economy +1 stability | 1 family
 
 
-**Academic/scribe**  
-Construction: 10000 sp, 5 weeks  
-Requirements: Parchment maker  
-Workers: 1 educated family  
-Bonus: +2 stability, -1 economy  
-Size: 1
-
-**Animals Farm**  
-Construction: 1000 sp, 2 weeks  
-Farm Types: Sheep, Goats, Horses, Chickens, Pigs  
-Workers: 2 families  
-Bonus: +1 economy  
-Size: 4
-
-**Apothecary/pharmacist**  
-Construction: 10000 sp, 5 weeks  
-Workers: 1 educated family  
-Bonus: +2 stability, -2 economy  
-Size: 1
-
-**Bakery**  
-Construction: 5000 sp, 3 weeks  
-Requires: Mill and wheat farm  
-Workers: 1 family  
-Bonus: +1 economy  
-Size: 1
-
-**Beekeeper**  
-Construction: 500 sp, 1 week  
-Workers: 1 family  
-Bonus: +1 economy  
-Size: 1
-
-**Blacksmith**  
-Construction: 10000 sp, 6 weeks  
-Workers: 1 family  
-Bonus: +1 economy  
-Size: 1
-
-**Brewer**  
-Construction: 4000 sp, 3 weeks  
-Requires: Wheat farm, Cooper or Pottershop  
-Workers: 1 family  
-Bonus: +1 economy, +1 stability  
-Size: 1
 
 **Brick Maker**  
 Construction: 3000 sp, 2 weeks  
@@ -144,6 +104,13 @@ Size: 1
 Construction: free, 1 week  
 Workers: 1 family  
 Bonus: +1 stability  
+Size: 4
+
+**Animals Farm**  
+Construction: 1000 sp, 2 weeks  
+Farm Types: Sheep, Goats, Horses, Chickens, Pigs  
+Workers: 2 families  
+Bonus: +1 economy  
 Size: 4
 
 **Farm**  
