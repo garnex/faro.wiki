@@ -45,49 +45,55 @@ Protection | Requirements | Cost | Time | Size | Bonus | Workers
 # Buildings
 Building | Requirements | Cost | Time | Size | Bonus | Workers 
 ---------|--------------|------|------|------|-------|--------
-**Scribe** | Parchment maker | 10000sp | 5 | 1 | +2 stability -1 economy | 1 educated family
-**Apothecary** | - | 10000sp | 5 | 1 | +2 stability -2 economy | 1 educated family  
+**Scribe** | Parchment Maker | 10000sp | 5 | 1 | +2 stability, -1 economy | 1 educated family
+**Apothecary** | - | 10000sp | 5 | 1 | +2 stability, -2 economy | 1 educated family  
 **Bakery** | Mill and Wheat Farm | 5000 sp | 3 | 1 | +1 economy | 1 family
 **Beekeeper** | - | 500 sp | 1 | 1 | +1 economy | 1 family
 **Blacksmith** | - | 10000 sp | 6 | 1 | +1 economy | 1 family
-**Brewer** | Wheat Farm and Cooper | 4000 sp | 3 | 1 | +1 economy +1 stability | 1 family
+**Brewer** | Wheat Farm and Cooper | 4000 sp | 3 | 1 | +1 economy, +1 stability | 1 family
 **Brick Maker** | - | 3000 sp | 2 | 1 | +1 economy | 1 family  
-**Brothel** | - | 5000 sp | 3 | 1 | +2 economy -1 stability | 1 family 
-**Butchershop** | Animal Farm | 2000 sp | 3 | 1 | +1 stability +1 economy | 1 family
+**Brothel** | - | 5000 sp | 3 | 1 | +2 economy, -1 stability | 1 family 
+**Butchershop** | Animal Farm | 2000 sp | 3 | 1 | +1 stability, +1 economy | 1 family
+**Candle Maker** | Beekeeper | 1000 sp | 2 | 1 | +1 economy | 1 family
+**Cartographer** | Parchment Maker | 5000 sp | 3 | 1 | Local maps, trade routes, -1 economy | 1 educated family
+**Cobbler (shoes)** | Tanner | 5000 sp | 3 | 1 | +1 economy | 1 family 
+**Cooper (barrel maker)** | - | 3000 sp | 3 | 1 | +1 economy | 1 family
+**Dump** | - | Free | 1 | 4 | +1 stability | 1 family
+**General Store** | - | 2000 sp | 3 | 1 | +1 stability, +1 economy | 1 family
+**Library** | Parchment Maker | 50000 sp | 15 | 1 | +2 stability, -1 economy, Educates People | 1 educated family
+**Lumber Mill** | - | 10000 sp | 2 | 2 | +1 economy | 2 families  
+**Mill** | Wheat farm or Barley farm | 10000 sp | 8 | 1 | +1 stability | 1 family
+**Parchment maker** | - | 5000 sp | 3 | 1 | +1 stability | 1 family 
+**Pottershop** | - | 2000 sp | 2 | 1 | +1 stability | 1 family
+**Preserver (pickler)** | Vegetable farm and Pottershop | 4000 sp | 3 | 1 | +1 economy | 1 family
 
-
-**Candle Maker**  
-Construction: 1000 sp, 2 weeks  
-Requires: Beekeeper  
-Workers: 1 family  
-Bonus: +1 economy  
-Size: 1
-
-**Cartographer**  
-Construction: 5000 sp, 3 weeks  
-Requirements: Lumber Mill  
-Workers: 1 educated family  
-Bonus: Local maps, trade routes, -1 economy  
-Size: 1
-
-**Cobbler (shoes)**  
-Construction: 5000 sp, 3 weeks  
-Requirements: Tanner  
-Workers: 1 family  
-Bonus: +1 economy  
-Size: 1
-
-**Cooper (barrel maker)**  
+**Rope Maker** 
 Construction: 3000 sp, 3 weeks  
+Requires: Hemp farm  
 Workers: 1 family  
 Bonus: +1 economy  
 Size: 1
 
-**Dump**  
-Construction: free, 1 week  
+**Seamstress/Tailor**  
+Construction: 5000 sp, 3 weeks  
+Requirements: Linen Weaver, Cotton Weaver, Wool Weaver  
 Workers: 1 family  
-Bonus: +1 stability  
-Size: 4
+Bonus: +2 economy  
+Size: 1
+
+
+
+**Gardens**  
+Construction 15000 sp, 8 weeks  
+Bonus: +3 stability, -1 economy  
+Size: 6
+
+
+
+**Guildhall**  
+Construction: 15000 sp, 10 weeks  
+Size: 1
+
 
 **Animals Farm**  
 Construction: 1000 sp, 2 weeks  
@@ -103,20 +109,7 @@ Workers: 2 families
 Bonus: +1 economy  
 Size: 4
 
-**Gardens**  
-Construction 15000 sp, 8 weeks  
-Bonus: +3 stability, -1 economy  
-Size: 6
 
-**General Store**  
-Construction: 2000 sp, 3 weeks  
-Workers: 1 family  
-Bonus: +1 stability, +1 economy  
-Size: 1
-
-**Guildhall**  
-Construction: 15000 sp, 10 weeks  
-Size: 1
 
 **House (Small)**  
 Construction: 500 sp, 1 week  
@@ -136,18 +129,7 @@ Requirements: Stone quarry, Thatcher/Roofer
 Bonus: Houses 1 family, +2 stability  
 Size: 2
 
-**Library**  
-Construction 50000 sp, 15 weeks  
-Requirements: Parchment maker  
-Workers: 1 educated family  
-Bonus: +2 stability, -1 economy, Educates People  
-Size: 1
 
-**Lumber Mill**  
-Construction: 10000 sp, 2 weeks  
-Workers: 2 families  
-Bonus: +1 economy  
-Size: 2
 
 **Metal Mine**  
 Mine Types: copper, tin, silver, gold, coal  
@@ -156,12 +138,7 @@ Workers: 2 families
 Bonus: +2 economy  
 Size: 4
 
-**Mill**  
-Construction: 10000 sp, 8 weeks  
-Requires: Wheat farm or Barley farm  
-Workers: 1 family  
-Bonus: +1 stability  
-Size: 1
+
 
 **Orchards**  
 Construction: 1000 sp, 2 weeks  
@@ -170,38 +147,6 @@ Workers: 1 family
 Bonus: +1 economy, +1 stability  
 Size: 4
 
-**Parchment maker**  
-Construction: 5000 sp, 3 weeks  
-Workers: 1 family  
-Bonus: +1 stability  
-Size: 1
-
-**Pottershop**  
-Construction: 2000 sp, 2 weeks  
-Workers: 1 family  
-Bonus: +1 stability  
-Size: 1
-
-**Preserver (pickler)**  
-Construction: 4000 sp, 3 weeks  
-Requires: Vegetable farm, Pottershop  
-Workers: 1 family  
-Bonus: +1 economy  
-Size: 1
-
-**Rope Maker** 
-Construction: 3000 sp, 3 weeks  
-Requires: Hemp farm  
-Workers: 1 family  
-Bonus: +1 economy  
-Size: 1
-
-**Seamstress/Tailor**  
-Construction: 5000 sp, 3 weeks  
-Requirements: Linen Weaver, Cotton Weaver, Wool Weaver  
-Workers: 1 family  
-Bonus: +2 economy  
-Size: 1
 
 **Shrine**  
 Construction: 10000 sp, 8 weeks  
