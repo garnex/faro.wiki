@@ -47,31 +47,14 @@ Building | Requirements | Cost | Time | Size | Bonus | Workers
 ---------|--------------|------|------|------|-------|--------
 **Scribe** | Parchment maker | 10000sp | 5 | 1 | +2 stability -1 economy | 1 educated family
 **Apothecary** | - | 10000sp | 5 | 1 | +2 stability -2 economy | 1 educated family  
-**Bakery** | Mill | 5000 sp | 3 | 1 | +1 economy | 1 family
+**Bakery** | Mill and Wheat Farm | 5000 sp | 3 | 1 | +1 economy | 1 family
 **Beekeeper** | - | 500 sp | 1 | 1 | +1 economy | 1 family
 **Blacksmith** | - | 10000 sp | 6 | 1 | +1 economy | 1 family
-**Brewer** | Wheat and Cooper | 4000 sp | 3 | 1 | 1 economy +1 stability | 1 family
+**Brewer** | Wheat Farm and Cooper | 4000 sp | 3 | 1 | +1 economy +1 stability | 1 family
+**Brick Maker** | - | 3000 sp | 2 | 1 | +1 economy | 1 family  
+**Brothel** | - | 5000 sp | 3 | 1 | +2 economy -1 stability | 1 family 
+**Butchershop** | Animal Farm | 2000 sp | 3 | 1 | +1 stability +1 economy | 1 family
 
-
-
-**Brick Maker**  
-Construction: 3000 sp, 2 weeks  
-Workers: 1 family  
-Bonus: +1 economy  
-Size: 1
-
-**Brothel**  
-Construction: 5000 sp, 3 weeks	 				
-Workers: 1 family  
-Bonus: +2 economy, -1 stability  
-Size: 1
-
-**Butchershop**  
-Construction: 2000 sp, 3 weeks  
-Requirements: Animal Farm  
-Workers: 1 family  
-Bonus: +1 stability, +1 economy  
-Size: 1
 
 **Candle Maker**  
 Construction: 1000 sp, 2 weeks  
