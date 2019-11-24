@@ -40,6 +40,24 @@ Protection | Requirements | Cost | Time | Size | Bonus | Workers
 **Stone Gate** | Stone Quarry | 14000sp | 8 | 1 | +1 defense | 1 Guard
 **Fortified Stone Gate** | Stone Quarry | 20000sp | 12 | 2 | +3 defense | 2 Guard
 **30ft Stone Watchtower** | Stone Quarry | 14000sp | 8 | 1 | +3 defense | 1 Guard
+**Armorsmith** | - | 10000 sp | 6 | 1 | Defense +1 | 1 family
+**Barracks** | Brick Maker | 10000 sp | 10 | 2 | Defense +2 | - 
+**Bowyer** | - | 10000 sp | 6 | 1 | +1 defense | 1 family
+**Fletcher** | - | 10000 sp | 6 | 1 | +1 defense | 1 family  
+**Weaponsmith** | - | 10000 sp | 6 | 1 | +1 defense | 1 family
+
+
+## Military Units
+Unit | Requirements | Cost | Training Time | Bonus | Workers 
+-----|--------------|------|---------------|-------|--------
+**Archers** | Fletcher, Bowyer | 1000 sp | 10 | Defense +2, Economy -1 | 4 families
+**Armored Guard** | Weaponsmith, Armorsmith | 4000 sp | 10 | Defense +2, Stability +1, Economy -1 | 4 families
+**Guards** | Weaponsmith | 500 sp | 10 | Defense +1, Economy -1  | 4 families 
+**Mercenaries** | - | 2000 sp | - | Economy -3, stability -2, Defense +2 | A band of 10 heavily armed mercenaries.  
+**Scouts** | Fletcher, Bowyer, Tanner | 2000 sp | 10 | Defense +2, Stability +1, Economy -1 | 2 families
+**Sherriff/Guard captain/constable** | Weaponsmith, Armorsmith | 5000 sp | 10 | Defense +3, Stability +2, Economy -2 | 1 family
+
+
 
 
 # Shops
@@ -67,72 +85,26 @@ Building | Requirements | Cost | Time | Size | Bonus | Workers
 **Rope Maker** | Hemp farm | 3000 sp | 3 | 1 | +1 economy | 1 family  
 **Seamstress/Tailor** | Linen Weaver, Cotton Weaver, Wool Weaver | 5000 sp | 3 | 1 | +2 economy | 1 family
 **Soap maker** | - | 5000 sp | 3 | 1 | +1 stability | 1 family
+**Tavern/Inn** | - | 20000 sp | 8 | 2 | +1 stability, +1 economy | 1 family
+**Tax collector** | Parchment maker | 2000 sp | 2 | 1 | -1 stability, +3 economy | 1 educated family
+**School** | Lumber Mill | 5000 sp | 3 | 1 | +1 stability, educated families | 1 family  
+**Wainwright (wagon maker)** | Lumber Mill, Tanner, Wheelwright | 5000 sp | 3 | 1 | +1 economy, +1 stability | 1 family
+**Weaver** | Flax, Cotton or Sheep Farm | 3000 sp | 3 | 1 | +1 economy | 1 family
+**Wheelwright** | Lumber Mill | 5000 sp | 3 | 1 | +1 stability | 1 family
+**Winemaker** | Vineyard and a Cooper or Potter | 4000 sp | 3 | 1 | +1 economy, +1 stability | 1 family
 
 
-# Material Production
+# Production
 Building | Requirements | Cost | Time | Size | Bonus | Workers 
 ---------|--------------|------|------|------|-------|--------
 **Lumber Mill** | - | 10000 sp | 2 | 2 | +1 economy | 2 families  
 **Stone Quarry** | - | 20000 sp | 6 | 4 | +2 economy | 2 families
 **Tanner** | Sheep, Goat or Pig farm | 3 | 1 | +1 economy | 1 family  
-
-
-**Tavern/Inn**   
-Construction: 20000 sp, 8 weeks  
-Workers: 1 family  
-Bonus: +1 stability, +1 economy  
-Size: 2
-
-**Tax collector**  
-Construction: 2000 sp, 2 weeks  
-Requirements: Parchment maker  
-Workers: 1 educated family  
-Bonus: -1 stability, +3 economy  
-Size: 1
-
-**School**  
-Construction: 5000 sp, 3 weeks  
-Requirements: Lumber Mill  
-Workers: 1 family  
-Bonus: +1 stability  
-Size: 1
-
-
-**Wainwright (wagon maker)**  
-Construction: 5000 sp, 3 weeks  
-Requirements: Lumber Mill, Tanner, Wheelwright  
-Workers: 1 family  
-Bonus: +1 economy, +1 stability  
-Size: 1
-
-**Weaver**  
-Construction: 3000 sp, 3 weeks  
-Requires: Flax farm, Cotton Farm or Sheep Farm  
-Workers: 1 family  
-Bonus: +1 economy  
-Size: 1
-
-**Wheelwright**  
-Construction: 5000 sp, 3 weeks  
-Requirements: Lumber Mill  
-Workers: 1 family  
-Bonus: +1 stability  
-Size: 1
-
-**Winemaker**  
-Construction: 4000 sp, 3 weeks  
-Requires: Vineyard, Cooper or Pottershop  
-Workers: 1 family  
-Bonus: +1 economy, +1 stability  
-Size: 1
-
-
-**Metal Mine**  
-Mine Types: copper, tin, silver, gold, coal  
-Construction: 20000 sp, 6 weeks  
-Workers: 2 families  
-Bonus: +2 economy  
-Size: 4
+**Copper Mine** | - | 20000 sp | 6 | 4 | +2 economy | 2 families
+**Tin Mine** | - | 20000 sp | 6 | 4 | +2 economy | 2 families
+**Silver Mine** | - | 30000 sp | 6 | 4 | +2 economy | 2 families
+**Gold Mine** | - | 50000 sp | 6 | 4 | +2 economy | 2 families
+**Coal Mine** | - | 10000 sp | 6 | 4 | +2 economy | 2 families
 
 
 # Agriculture
@@ -173,102 +145,14 @@ Building | Requirements | Cost | Time | Size | Bonus | Workers
 **Dump** | - | Free | 1 | 4 | +1 stability | 1 family
 
 
-
-
-
-
-
-
-
-
-
-
-# Military
-**Archers**  
-Training: 1000 sp, 10 weeks  
-Requirements: Fletcher, Bowyer  
-Workers: 4 families  
-Bonus: Defense +2, Economy -1
-
-**Armored Guard**  
-Training: 2000 sp, 10 weeks  
-Requirements: Weaponsmith, Armorsmith  
-Workers: 2 families  
-Bonus: Defense +2, Stability +1, Economy -1
-
-**Armorsmith**  
-Construction: 10000 sp, 6 weeks  
-Workers: 1 family  
-Bonus: Defense +1  
-Size: 1
-
-**Barracks**  
-Construction: 10000 sp, 10 weeks  
-Requirements: Brick Maker  
-Bonus: Defense +2  
-Size: 2
-
-**Bowyer**  
-Construction: 10000 sp, 6 weeks  
-Workers: 1 family  
-Bonus: Defense +1  
-Size: 1
-
-**Fletcher**  
-Construction: 10000 sp, 6 weeks  
-Workers: 1 family  
-Bonus: Defense +1  
-Size: 1
-
-**Guards**  
-Construction: 500 sp, 10 weeks  
-Workers: 4 families  
-Bonus: Defense +1, Economy -1 
-
-**Mercenaries**  
-Training: 2000 sp  
-A band of 10 heavily armed mercenaries.  
-Bonus: Economy -3, stability -2, Defense +2
-
-**Scouts**  
-Training: 2000 sp, 10 weeks  
-Requirements: Fletcher, Bowyer, Tanner  
-Workers: 2 families  
-Bonus: Defense +2, Stability +1, Economy -1
-
-**Sherriff/Guard captain/constable**  
-Training: 5000 sp, 10 weeks  
-Requirements: Weaponsmith, Armorsmith  
-Workers: 1 family  
-Bonus: Defense +3, Stability +2, Economy -2
-
-**Weaponsmith**  
-Construction: 10000 sp, 6 weeks  
-Workers: 1 family  
-Bonus: +1 defense  
-Size: 1
-
 # Professionals
-**Carpenter/Wood worker**  
-Workers: 1 family  
-Bonus: -1 Economy
-
-**Clay mason**  
-Workers: 1 family  
-Bonus: -1 Economy
-
-**Hunter, Trapper, Forager**  
-Training: 100 sp, 1 week  
-Workers: 1 family  
-Bonus: +1 economy
-
-**Stone mason**  
-Workers: 1 family  
-Bonus: -1 Economy
-
-**Thatchers/roofers**  
-Workers: 1 family
-Bonus: -1 Economy
+Profession | Cost | Time | Bonus | Workers 
+-----------|------|------|-------|--------
+**Carpenter/Wood worker** | - | - | -1 Economy | 1 family
+**Clay mason** | - | - | -1 Economy | 1 family
+**Stone mason** | - | - | -1 Economy | 1 family
+**Thatchers/roofers** | - | - | -1 Economy | 1 family
+**Hunter, Trapper, Forager** | 100 sp | 1 | +1 economy | 1 family 
 
 ## General Laborers
 General Laborers provide much needed services for the community but are only a drag on the economy.  You only need to create general laborers when the townsfolk ask otherwise they give no benefit (but still costs -1 economy).  Each general laborer requires 2 families and creates -1 economy, +1 stability with no cost.  Below are some general laborers.
