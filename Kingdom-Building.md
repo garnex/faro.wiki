@@ -104,7 +104,7 @@ Building | Requirements | Cost | Time | Size | Bonus | Workers
 **Silver Mine** | - | 30000 sp | 6 | 4 | +2 economy | 2 families
 **Stone Quarry** | - | 20000 sp | 6 | 4 | +2 economy | 2 families
 **Tin Mine** | - | 20000 sp | 6 | 4 | +2 economy | 2 families
-**Tanner** | Sheep, Goat or Pig farm | 3 | 1 | +1 economy | 1 family 
+**Tanner** | Sheep, Goat or Pig farm | 3000 sp | 3 | 1 | +1 economy | 1 family 
 
 
 # Agriculture
