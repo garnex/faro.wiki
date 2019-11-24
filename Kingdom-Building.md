@@ -53,7 +53,7 @@ Building | Requirements | Cost | Time | Size | Bonus | Workers
 **Brewer** | Wheat Farm and Cooper | 4000 sp | 3 | 1 | +1 economy, +1 stability | 1 family
 **Brick Maker** | - | 3000 sp | 2 | 1 | +1 economy | 1 family  
 **Brothel** | - | 5000 sp | 3 | 1 | +2 economy, -1 stability | 1 family 
-**Butchershop** | Animal Farm | 2000 sp | 3 | 1 | +1 stability, +1 economy | 1 family
+**Butcher** | Animal Farm | 2000 sp | 3 | 1 | +1 stability, +1 economy | 1 family
 **Candle Maker** | Beekeeper | 1000 sp | 2 | 1 | +1 economy | 1 family
 **Cartographer** | Parchment Maker | 5000 sp | 3 | 1 | Local maps, trade routes, -1 economy | 1 educated family
 **Cobbler (shoes)** | Tanner | 5000 sp | 3 | 1 | +1 economy | 1 family 
@@ -64,70 +64,46 @@ Building | Requirements | Cost | Time | Size | Bonus | Workers
 **Lumber Mill** | - | 10000 sp | 2 | 2 | +1 economy | 2 families  
 **Mill** | Wheat farm or Barley farm | 10000 sp | 8 | 1 | +1 stability | 1 family
 **Parchment maker** | - | 5000 sp | 3 | 1 | +1 stability | 1 family 
-**Pottershop** | - | 2000 sp | 2 | 1 | +1 stability | 1 family
+**Potter** | - | 2000 sp | 2 | 1 | +1 stability | 1 family
 **Preserver (pickler)** | Vegetable farm and Pottershop | 4000 sp | 3 | 1 | +1 economy | 1 family
-
-**Rope Maker** 
-Construction: 3000 sp, 3 weeks  
-Requires: Hemp farm  
-Workers: 1 family  
-Bonus: +1 economy  
-Size: 1
-
-**Seamstress/Tailor**  
-Construction: 5000 sp, 3 weeks  
-Requirements: Linen Weaver, Cotton Weaver, Wool Weaver  
-Workers: 1 family  
-Bonus: +2 economy  
-Size: 1
+**Rope Maker** | Hemp farm | 3000 sp | 3 | 1 | +1 economy | 1 family  
+**Seamstress/Tailor** | Linen Weaver, Cotton Weaver, Wool Weaver | 5000 sp | 3 | 1 | +2 economy | 1 family
 
 
 
-**Gardens**  
-Construction 15000 sp, 8 weeks  
-Bonus: +3 stability, -1 economy  
-Size: 6
+Agriculture | Requirements | Cost | Time | Size | Bonus | Workers 
+------------|--------------|------|------|------|-------|--------
+**Sheep Farm** | - | 1000 sp | 2 | 2 | +1 economy | 2 families 
+**Goat Farm** | - | 1000 sp | 2 | 2 | +1 economy | 2 families 
+**Horse Farm** | - | 5000 sp | 2 | 6 | +1 economy, +1 defense | 2 families 
+**Chicken Farm** | - | 500 sp | 2 | 4 | +1 economy | 1 family 
+**Pig Farm** | - | 1000 sp | 2 | 4 | +1 economy | 1 families 
+**Wheat Farm** | - | 1000 sp | 2 | 4 | +1 economy | 2 families 
+**Barley Farm** | - | 1000 sp | 2 | 4 | +1 economy | 2 families 
+**Sorghum Farm** | - | 1000 sp | 2 | 4 | +1 economy | 2 families 
+**Vegetable Farm** | - | 1000 sp | 2 | 2 | +1 economy | 1 family 
+**Rapeseed Oil Farm** | - | 1000 sp | 2 | 4 | +1 economy | 2 families 
+**Cotten Farm** | - | 1000 sp | 2 | 4 | +1 economy | 2 families 
+**Flax Farm** | - | 1000 sp | 2 | 4 | +1 economy | 2 families 
+**Hemp Farm** | - | 1000 sp | 2 | 2 | +1 economy | 2 families 
+**Lemon Orchard** | - | 1000 sp | 2 | 4 | +1 economy, +1 stability | 1 family 
+**Apples Orchard** | - | 1000 sp | 2 | 4 | +1 economy, +1 stability | 1 family 
+**Oranges Orchard** | - | 1000 sp | 2 | 4 | +1 economy, +1 stability | 1 family 
+**Olives Orchard** | - | 1500 sp | 2 | 4 | +1 economy, +1 stability | 1 family 
+**Figs Orchard** | - | 1500 sp | 2 | 4 | +1 economy, +1 stability | 1 family 
+**Almonds Orchard** | - | 1500 sp | 2 | 4 | +1 economy, +1 stability | 1 family 
+**Vineyard Orchard** | - | 3000 sp | 2 | 4 | +1 economy, +1 stability | 2 families 
 
 
 
-**Guildhall**  
-Construction: 15000 sp, 10 weeks  
-Size: 1
+Home and Amenities | Requirements | Cost | Time | Size | Bonus | Workers 
+-------------------|--------------|------|------|------|-------|--------
+**Gardens** | - | 15000 sp | 8 | 6 | +3 stability, -1 economy | -
+**Guildhall** | Lumber Mill, Thatcher/Roofer | 15000 sp | 10 | 1 | - | -
+**House (Small)** | Lumber Mill, Thatcher/Roofer | 500 sp | 1 | 1/4 | Houses 1 family | -
+**House (Medium)** | Brick Maker, Thatcher/Roofer | 1500 sp | 5 | 1 | Houses 1 family, +1 stability | -
+**House (Large)** | Stone quarry, Thatcher/Roofer| 5000 sp | 10 | 2 | Houses 1 family, +2 stability | -
 
-
-**Animals Farm**  
-Construction: 1000 sp, 2 weeks  
-Farm Types: Sheep, Goats, Horses, Chickens, Pigs  
-Workers: 2 families  
-Bonus: +1 economy  
-Size: 4
-
-**Farm**  
-Construction: 1000 sp, 2 weeks  
-Farm Types: Wheat, Barley, Sorghum, Vegetables, Rapeseed Oil, Cotten, Flax, Hemp  
-Workers: 2 families  
-Bonus: +1 economy  
-Size: 4
-
-
-
-**House (Small)**  
-Construction: 500 sp, 1 week  
-Requirements: Lumber Mill, Thatcher/Roofer  
-Bonus: Houses 1 family  
-Size: 1/4
-
-**House (Medium)**  
-Construction: 1500 sp, 3 weeks  
-Requirements: Brick Maker, Thatcher/Roofer  
-Bonus: Houses 1 family, +1 stability  
-Size: 1
-
-**House (Large)**  
-Construction: 5000 sp, 5 weeks  
-Requirements: Stone quarry, Thatcher/Roofer  
-Bonus: Houses 1 family, +2 stability  
-Size: 2
 
 
 
@@ -140,12 +116,7 @@ Size: 4
 
 
 
-**Orchards**  
-Construction: 1000 sp, 2 weeks  
-Orchard Types: Lemons, Apples, Oranges, Olives, Figs, Almonds, Vineyard  
-Workers: 1 family  
-Bonus: +1 economy, +1 stability  
-Size: 4
+
 
 
 **Shrine**  
