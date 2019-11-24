@@ -42,7 +42,7 @@ Protection | Requirements | Cost | Time | Size | Bonus | Workers
 **30ft Stone Watchtower** | Stone Quarry | 14000sp | 8 | 1 | +3 defense | 1 Guard
 
 
-# Buildings
+# Shops
 Building | Requirements | Cost | Time | Size | Bonus | Workers 
 ---------|--------------|------|------|------|-------|--------
 **Scribe** | Parchment Maker | 10000sp | 5 | 1 | +2 stability, -1 economy | 1 educated family
@@ -58,91 +58,24 @@ Building | Requirements | Cost | Time | Size | Bonus | Workers
 **Cartographer** | Parchment Maker | 5000 sp | 3 | 1 | Local maps, trade routes, -1 economy | 1 educated family
 **Cobbler (shoes)** | Tanner | 5000 sp | 3 | 1 | +1 economy | 1 family 
 **Cooper (barrel maker)** | - | 3000 sp | 3 | 1 | +1 economy | 1 family
-**Dump** | - | Free | 1 | 4 | +1 stability | 1 family
 **General Store** | - | 2000 sp | 3 | 1 | +1 stability, +1 economy | 1 family
 **Library** | Parchment Maker | 50000 sp | 15 | 1 | +2 stability, -1 economy, Educates People | 1 educated family
-**Lumber Mill** | - | 10000 sp | 2 | 2 | +1 economy | 2 families  
 **Mill** | Wheat farm or Barley farm | 10000 sp | 8 | 1 | +1 stability | 1 family
 **Parchment maker** | - | 5000 sp | 3 | 1 | +1 stability | 1 family 
 **Potter** | - | 2000 sp | 2 | 1 | +1 stability | 1 family
 **Preserver (pickler)** | Vegetable farm and Pottershop | 4000 sp | 3 | 1 | +1 economy | 1 family
 **Rope Maker** | Hemp farm | 3000 sp | 3 | 1 | +1 economy | 1 family  
 **Seamstress/Tailor** | Linen Weaver, Cotton Weaver, Wool Weaver | 5000 sp | 3 | 1 | +2 economy | 1 family
+**Soap maker** | - | 5000 sp | 3 | 1 | +1 stability | 1 family
 
 
+# Material Production
+Building | Requirements | Cost | Time | Size | Bonus | Workers 
+---------|--------------|------|------|------|-------|--------
+**Lumber Mill** | - | 10000 sp | 2 | 2 | +1 economy | 2 families  
+**Stone Quarry** | - | 20000 sp | 6 | 4 | +2 economy | 2 families
+**Tanner** | Sheep, Goat or Pig farm | 3 | 1 | +1 economy | 1 family  
 
-Agriculture | Requirements | Cost | Time | Size | Bonus | Workers 
-------------|--------------|------|------|------|-------|--------
-**Sheep Farm** | - | 1000 sp | 2 | 2 | +1 economy | 2 families 
-**Goat Farm** | - | 1000 sp | 2 | 2 | +1 economy | 2 families 
-**Horse Farm** | - | 5000 sp | 2 | 6 | +1 economy, +1 defense | 2 families 
-**Chicken Farm** | - | 500 sp | 2 | 4 | +1 economy | 1 family 
-**Pig Farm** | - | 1000 sp | 2 | 4 | +1 economy | 1 families 
-**Wheat Farm** | - | 1000 sp | 2 | 4 | +1 economy | 2 families 
-**Barley Farm** | - | 1000 sp | 2 | 4 | +1 economy | 2 families 
-**Sorghum Farm** | - | 1000 sp | 2 | 4 | +1 economy | 2 families 
-**Vegetable Farm** | - | 1000 sp | 2 | 2 | +1 economy | 1 family 
-**Rapeseed Oil Farm** | - | 1000 sp | 2 | 4 | +1 economy | 2 families 
-**Cotten Farm** | - | 1000 sp | 2 | 4 | +1 economy | 2 families 
-**Flax Farm** | - | 1000 sp | 2 | 4 | +1 economy | 2 families 
-**Hemp Farm** | - | 1000 sp | 2 | 2 | +1 economy | 2 families 
-**Lemon Orchard** | - | 1000 sp | 2 | 4 | +1 economy, +1 stability | 1 family 
-**Apples Orchard** | - | 1000 sp | 2 | 4 | +1 economy, +1 stability | 1 family 
-**Oranges Orchard** | - | 1000 sp | 2 | 4 | +1 economy, +1 stability | 1 family 
-**Olives Orchard** | - | 1500 sp | 2 | 4 | +1 economy, +1 stability | 1 family 
-**Figs Orchard** | - | 1500 sp | 2 | 4 | +1 economy, +1 stability | 1 family 
-**Almonds Orchard** | - | 1500 sp | 2 | 4 | +1 economy, +1 stability | 1 family 
-**Vineyard Orchard** | - | 3000 sp | 2 | 4 | +1 economy, +1 stability | 2 families 
-
-
-
-Home and Amenities | Requirements | Cost | Time | Size | Bonus | Workers 
--------------------|--------------|------|------|------|-------|--------
-**Gardens** | - | 15000 sp | 8 | 6 | +3 stability, -1 economy | -
-**Guildhall** | Lumber Mill, Thatcher/Roofer | 15000 sp | 10 | 1 | - | -
-**House (Small)** | Lumber Mill, Thatcher/Roofer | 500 sp | 1 | 1/4 | Houses 1 family | -
-**House (Medium)** | Brick Maker, Thatcher/Roofer | 1500 sp | 5 | 1 | Houses 1 family, +1 stability | -
-**House (Large)** | Stone quarry, Thatcher/Roofer| 5000 sp | 10 | 2 | Houses 1 family, +2 stability | -
-
-
-
-
-**Metal Mine**  
-Mine Types: copper, tin, silver, gold, coal  
-Construction: 20000 sp, 6 weeks  
-Workers: 2 families  
-Bonus: +2 economy  
-Size: 4
-
-
-
-
-
-
-**Shrine**  
-Construction: 10000 sp, 8 weeks  
-Requirements: Stone quarry  
-Bonus: +1 stability, -1 economy  
-Size: 1
-
-**Soap maker**  
-Construction: 5000 sp, 3 weeks  
-Workers: 1 family  
-Bonus: +1 stability  
-Size: 1
-
-**Stone Quarry**  
-Construction: 20000 sp, 6 weeks  
-Workers: 2 families  
-Bonus: +2 economy  
-Size: 1
-
-**Tanner**  
-Construction: 3000 sp, 3 weeks  
-Requires: Sheep, Goat or Pig farm  
-Workers: 1 family  
-Bonus: +1 economy  
-Size: 1
 
 **Tavern/Inn**   
 Construction: 20000 sp, 8 weeks  
@@ -164,12 +97,6 @@ Workers: 1 family
 Bonus: +1 stability  
 Size: 1
 
-**Temple**  
-Construction: 50000 sp, 15 weeks  
-Requirements: Stone quarry  
-Workers: 1 family  
-Bonus: +3 stability, -1 economy  
-Size: 4
 
 **Wainwright (wagon maker)**  
 Construction: 5000 sp, 3 weeks  
@@ -198,6 +125,63 @@ Requires: Vineyard, Cooper or Pottershop
 Workers: 1 family  
 Bonus: +1 economy, +1 stability  
 Size: 1
+
+
+**Metal Mine**  
+Mine Types: copper, tin, silver, gold, coal  
+Construction: 20000 sp, 6 weeks  
+Workers: 2 families  
+Bonus: +2 economy  
+Size: 4
+
+
+# Agriculture
+Building | Requirements | Cost | Time | Size | Bonus | Workers 
+------------|--------------|------|------|------|-------|--------
+**Sheep Farm** | - | 1000 sp | 2 | 2 | +1 economy | 2 families 
+**Goat Farm** | - | 1000 sp | 2 | 2 | +1 economy | 2 families 
+**Horse Farm** | - | 5000 sp | 2 | 6 | +1 economy, +1 defense | 2 families 
+**Chicken Farm** | - | 500 sp | 2 | 4 | +1 economy | 1 family 
+**Pig Farm** | - | 1000 sp | 2 | 4 | +1 economy | 1 families 
+**Wheat Farm** | - | 1000 sp | 2 | 4 | +1 economy | 2 families 
+**Barley Farm** | - | 1000 sp | 2 | 4 | +1 economy | 2 families 
+**Sorghum Farm** | - | 1000 sp | 2 | 4 | +1 economy | 2 families 
+**Vegetable Farm** | - | 1000 sp | 2 | 2 | +1 economy | 1 family 
+**Rapeseed Oil Farm** | - | 1000 sp | 2 | 4 | +1 economy | 2 families 
+**Cotten Farm** | - | 1000 sp | 2 | 4 | +1 economy | 2 families 
+**Flax Farm** | - | 1000 sp | 2 | 4 | +1 economy | 2 families 
+**Hemp Farm** | - | 1000 sp | 2 | 2 | +1 economy | 2 families 
+**Lemon Orchard** | - | 1000 sp | 2 | 4 | +1 economy, +1 stability | 1 family 
+**Apples Orchard** | - | 1000 sp | 2 | 4 | +1 economy, +1 stability | 1 family 
+**Oranges Orchard** | - | 1000 sp | 2 | 4 | +1 economy, +1 stability | 1 family 
+**Olives Orchard** | - | 1500 sp | 2 | 4 | +1 economy, +1 stability | 1 family 
+**Figs Orchard** | - | 1500 sp | 2 | 4 | +1 economy, +1 stability | 1 family 
+**Almonds Orchard** | - | 1500 sp | 2 | 4 | +1 economy, +1 stability | 1 family 
+**Vineyard Orchard** | - | 3000 sp | 2 | 4 | +1 economy, +1 stability | 2 families 
+
+
+# Homes and Amenities
+Building | Requirements | Cost | Time | Size | Bonus | Workers 
+---------|--------------|------|------|------|-------|--------
+**Gardens** | - | 15000 sp | 8 | 6 | +3 stability, -1 economy | - 
+**Guildhall** | Lumber Mill, Thatcher/Roofer | 15000 sp | 10 | 1 | - | - 
+**House (Small)** | Lumber Mill, Thatcher/Roofer | 500 sp | 1 | 1/4 | Houses 1 family | - 
+**House (Medium)** | Brick Maker, Thatcher/Roofer | 1500 sp | 5 | 1 | Houses 1 family, +1 stability | - 
+**House (Large)** | Stone quarry, Thatcher/Roofer| 5000 sp | 10 | 2 | Houses 1 family, +2 stability | - 
+**Shrine** | Stone quarry | 10000 sp | 8 | 1 | +1 stability, -1 economy | - 
+**Temple** | Stone quarry | 50000 sp | 15 | 4 | +3 stability, -2 economy | 1 family
+**Dump** | - | Free | 1 | 4 | +1 stability | 1 family
+
+
+
+
+
+
+
+
+
+
+
 
 # Military
 **Archers**  
