@@ -141,6 +141,9 @@ Building | Requirements | Cost | Time | Size | Bonus | Workers
 **House (Small)** | Lumber Mill, Thatcher/Roofer | 500 sp | 1 | 1/4 | Houses 1 family | - 
 **House (Medium)** | Brick Maker, Thatcher/Roofer | 1500 sp | 5 | 1 | Houses 1 family, +1 stability | - 
 **House (Large)** | Stone quarry, Thatcher/Roofer| 5000 sp | 10 | 2 | Houses 1 family, +2 stability | - 
+**Fortified House (Small)** | Brick Maker, Thatcher/Roofer | 5000 sp | 10 | 1/4 | Houses 1 family, +1 defense | - 
+**Fortified House (Medium)** | Brick Maker, Thatcher/Roofer | 15000 sp | 12 | 1 | Houses 1 family, +1 stability, +1 defense | - 
+**Fortified House (Large)** | Stone quarry, Thatcher/Roofer| 50000 sp | 15 | 2 | Houses 1 family, +2 stability, +2 defense | - 
 **Shrine** | Stone quarry | 10000 sp | 8 | 1 | +1 stability, -1 economy | - 
 **Temple** | Stone quarry | 50000 sp | 15 | 4 | +3 stability, -2 economy | 1 family
 
